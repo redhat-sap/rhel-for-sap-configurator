@@ -226,6 +226,8 @@
 //       Wed Nov 04 2026
 // v1.29.0: SAP note 2378962: last HANA SPS07 rev is 079.12. Add RHEL 10.3 and 9.9.
 //       Mon Dec 07 2026
+// v1.29.1: Some layout and design changes
+//       Mon Dec 07 2026
 
 function displaySelections() { // used for debugging
    var elem = document.getElementsByName('sapSelect');
