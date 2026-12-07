@@ -62,11 +62,12 @@ h2 {
 .radio-toolbar label {
   display: inline-block;
   background-color: #d0d0d0;
-  padding: 7px 15px;
+  margin: 0 1px;
+  padding: 5px 12px;
   font-family: sans-serif, Arial;
   font-size: 16px;
-  border: 2px solid #404040;
-  border-radius: 6px;
+  border: 1px solid #404040;
+  border-radius: 10px;
 }
 
 .radio-toolbar input[type="radio"]:checked + label {
@@ -81,11 +82,11 @@ h2 {
 }
 
 .radio-toolbar input[type="radio"]:focus + label {
-  border: 2px solid #406080;
+  border: 1px solid #406080;
 }
 
 .radio-toolbar label:hover {
-  background-color: #d0e0f0;
+  background-color: #b8e0ff;
 }
 
 .button {
