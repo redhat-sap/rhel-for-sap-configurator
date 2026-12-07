@@ -55,7 +55,7 @@
 // v1.5.20: SAP note 2235581: Support for SAP HANA on RHEL 8.4 on x86_64
 //       Fri Jul 30 2021
 // v1.5.21: SAP note 2378962: last SPS05 rev is now 057. Last SPS04 rev is 048.06.
-//       Wed Sep  1 2021
+//       Wed Sep 01 2021
 // v1.5.22: SAP note 2235581: Support for SAP HANA on RHEL 8.4 on ppc64le; modified EOSL dates
 //       Wed Sep 29 2021
 // v1.5.23: SAP note 2378962: last SPS05 rev is now 058.
@@ -65,7 +65,7 @@
 // v1.5.25: SAP note 2378962: last SPS05 rev is now 059.
 //       Fri Nov 19 2021
 // v1.5.26: SAP note 2378962: SPS06 rev 060 is available.
-//       Mon Dec  6 2021
+//       Mon Dec 06 2021
 // v1.5.27: SAP note 2378962: last SPS05 rev is now 059.01.
 //       Thu Jan 20 2022
 // v1.5.28: SAP note 2378962 (new version 90): last SPS06 rev is now 061.
@@ -137,13 +137,13 @@
 // v1.6.2: SAP note 2378962: last HANA SPS07 rev is now 075.
 //       Wed Dec 20 2023
 // v1.6.3: SAP note 2378962: last HANA SPS07 rev is now 076, last HANA SPS05 rev is now 059.12.
-//       Thu Mar  7 2024
+//       Thu Mar 07 2024
 // v1.6.4: SAP note 2378962: last HANA SPS07 rev is now 077
-//       Wed Apr  3 2024
+//       Wed Apr 03 2024
 // v1.6.5: SAP note 2378962: last HANA SPS07 rev is now 078, last HANA SPS05 rev is now 059.13.
-//       Wed Jun  5 2024
+//       Wed Jun 05 2024
 // v1.6.6: Added RHEL 9.4 and RHEL 8.10.
-//       Wed Jun  5 2024
+//       Wed Jun 05 2024
 // v1.6.7: SAP note 2378962: last HANA SPS07 rev is now 079, last HANA SPS05 rev is now 059.14.
 //       Wed Jul 31 2024
 // v1.6.8: SAP note 2235581: support for HANA on RHEL 9.4 on x86_64 and ppc64le
@@ -163,7 +163,7 @@
 // v1.6.15: SAP note 2378962: last HANA SPS08 rev is 083.00, last HANA SPS07 rev is 079.03.
 //       Mon Mar 17 2025
 // v1.6.16: SAP note 2378962: last HANA SPS08 rev is 084.00, last HANA SPS05 rev is 059.17.
-//       Tue Apr  1 2025
+//       Tue Apr 01 2025
 // v1.7.0: New RHEL releases 10.0 and 9.6. SAP note 2378962: last HANA SPS08 rev is 085.00, last HANA SPS07 rev is 079.04.
 //       Wed May 21 2025
 // v1.8.0: SAP note 2378962: last HANA SPS07 rev is 079.05.
@@ -171,15 +171,15 @@
 // v1.9.0: SAP note 2378962: last HANA SPS05 rev is 059.18.
 //       Wed Jun 18 2025
 // v1.9.1: Bug fix for wrong link to SAP note 3108302
-//       Wed Jul  9 2025
+//       Wed Jul 09 2025
 // v1.10.0: SAP note 2378962: last HANA SPS08 rev is 086.00.
-//       Wed Jul  9 2025
+//       Wed Jul 09 2025
 // v1.11.0: SAP note 2235581: support for HANA on RHEL 9.6 on x86_64 and ppc64le
 //       Mon Aug 18 2025
 // v1.12.0: SAP note 2378962: last HANA SPS07 rev is 079.06.
 //       Thu Aug 28 2025
 // v1.13.0: SAP note 2378962: last HANA SPS08 rev is 087.00.
-//       Thu Sep  4 2025
+//       Thu Sep 04 2025
 // v1.14.0: SAP note 2378962: last HANA SPS05 rev is 059.19.
 //       Thu Sep 11 2025
 // v1.15.0: SAP note 2378962: last HANA SPS08 rev is 088.00, last HANA SPS07 rev is 079.07
@@ -187,21 +187,21 @@
 // v1.16.0: SAP note 2378962: last HANA SPS05 rev is 059.20.
 //       Mon Dec 22 2025
 // v1.17.0: SAP note 2378962: last HANA SPS08 rev is 089.00, last HANA SPS07 rev is 079.08
-//       Thu Jan  8 2026
+//       Thu Jan 08 2026
 // v1.18.0: SAP note 2235581: support for HANA on RHEL 10.2 on x86_64 and ppc64le
-//       Thu Feb  5 2026
+//       Thu Feb 05 2026
 // v1.18.1: Added missing RHEL information for SAP NetWeaver on RHEL 9.4+ and 10.1
-//       Thu Feb  5 2026
+//       Thu Feb 05 2026
 // v1.19.0: SAP note 2378962: last HANA SPS08 rev is 089.01.
 //       Thu Feb 12 2026
 // v1.19.1: Some "Support ends" -> "Support ended" changes
 //       Tue Feb 17 2026
 // v1.20.0: SAP note 2378962: last HANA SPS07 rev is 079.09.
-//       Wed Apr  1 2026
+//       Wed Apr 01 2026
 // v1.21.0: SAP note 2378962: last HANA SPS08 rev is 089.02.
 //       Wed Apr 14 2026
 // v1.22.0: SAP note 2378962: last HANA SPS08 rev is 089.03. Support duration for RHEL modified after 31-May-2026 has passed.
-//       Mon Jun  8 2026
+//       Mon Jun 08 2026
 // v1.23.0: SAP note 2378962: last HANA SPS07 rev is 079.10. Add RHEL 10.2 and 9.8.
 //       Thu Jun 25 2026
 // v1.23.1: Fix some RHEL 10 related infos and links
@@ -209,7 +209,7 @@
 // v1.23.2: Fix some more RHEL 10 related infos
 //       Thu Jun 25 2026
 // v1.24.0: SAP note 2378962: last HANA SPS08 rev is 089.04.
-//       Mon Aug  3 2026
+//       Mon Aug 03 2026
 // v1.25.0: SAP note 2378962: last HANA SPS08 rev is 089.05.
 //       Tue Sep 15 2026
 // v1.26.0: SAP note 2378962: last HANA SPS07 rev is 079.11.
@@ -223,7 +223,9 @@
 // v1.27.1: RHEL 10.2 is now the default selection for the RHEL release.
 //       Tue Oct 27 2026
 // v1.28.0: SAP note 2378962: last HANA SPS08 rev is 089.06.
-//       Wed Nov  4 2026
+//       Wed Nov 04 2026
+// v1.29.0: SAP note 2378962: last HANA SPS07 rev is 079.12. Add RHEL 10.3 and 9.9.
+//       Mon Dec 07 2026
 
 function displaySelections() { // used for debugging
    var elem = document.getElementsByName('sapSelect');
@@ -274,7 +276,7 @@ function displayResults() {
    last_hana2_sps04 = "HANA 2.0 SPS04 rev 48.06";
    last_hana2_sps05 = "HANA 2.0 SPS05 rev 59.20";
    last_hana2_sps06 = "HANA 2.0 SPS06 rev 67.04";
-   last_hana2_sps07 = "HANA 2.0 SPS07 rev 79.11";
+   last_hana2_sps07 = "HANA 2.0 SPS07 rev 79.12";
    last_hana2_sps08 = "HANA 2.0 SPS08 rev 89.06";
    resources_nw_rhel6 = "<a href=\"https://access.redhat.com/solutions/1544043\">Red Hat KB 1544043</a> - How to subscribe RHEL 6/7 system to RHEL for SAP Channel?" + "<br>" +
 "<a href=\"https://me.sap.com/notes/1496410\">SAP note 1496410</a> - Red Hat Enterprise Linux 6.x: Installation and Upgrade" + "<br>" +
@@ -330,9 +332,11 @@ function displayResults() {
    e4s_96 = "E4S available";
    e4s_97 = "E4S not available";
    e4s_98 = "E4S available";
+   e4s_99 = "E4S not available";
    e4s_100 = "E4S available";
    e4s_101 = "E4S not available";
    e4s_102 = "E4S available";
+   e4s_103 = "E4S not available";
    end_of_support_80  = "ended December 31, 2020";
    end_of_support_81  = "ended November 30, 2023";
    end_of_support_82  = "ended April 30, 2024";
@@ -353,9 +357,11 @@ function displayResults() {
    end_of_support_96  = "ends May 31, 2029";
    end_of_support_97  = "ended April 30, 2026";
    end_of_support_98  = "ends May 31, 2030";
+   end_of_support_99  = "ends April 30, 2027";
    end_of_support_100 = "ends May 31, 2029";
    end_of_support_101 = "ended April 30, 2026";
    end_of_support_102 = "ends May 31, 2030";
+   end_of_support_103 = "ends April 30, 2027";
    rhel_kernel = {
       "8.0": {
          "gcc": "8",
@@ -577,6 +583,17 @@ function displayResults() {
             "ppc64le": "N/A"
          }
       },
+      "9.9": {
+         "gcc": "11",
+         "initial_version": "5.14.0-741.14.1.el9_9",
+         "end_of_support": "April 30, 2027",
+         "support": "ended",
+         "e4s": "not available",
+         "min_version_for_hana": {
+            "x86_64": "N/A",
+            "ppc64le": "N/A"
+         }
+      },
       "10.0": {
          "gcc": "14",
          "initial_version": "6.12.0-55.9.1.el10_0",
@@ -608,6 +625,17 @@ function displayResults() {
          "min_version_for_hana": {
             "x86_64": "6.12.0-211.63.1.el10_2",
             "ppc64le": "6.12.0-211.63.1.el10_2"
+         }
+      },
+      "10.3": {
+         "gcc": "14",
+         "initial_version": "6.12.0-264.9.1.el10_3",
+         "end_of_support": "April 30, 2027",
+         "support": "ended",
+         "e4s": "not available",
+         "min_version_for_hana": {
+            "x86_64": "N/A",
+            "ppc64le": "N/A"
          }
       }
    };
@@ -704,9 +732,11 @@ function displayResults() {
    document.getElementById("id_96").disabled = false;
    document.getElementById("id_97").disabled = false;
    document.getElementById("id_98").disabled = false;
+   document.getElementById("id_99").disabled = false;
    document.getElementById("id_100").disabled = false;
    document.getElementById("id_101").disabled = false;
    document.getElementById("id_102").disabled = false;
+   document.getElementById("id_103").disabled = false;
    document.getElementById("id_Cloud_on").disabled = false;
    if (vArch == "ppc64le") {
       document.getElementById("id_72").disabled = true;
@@ -742,9 +772,11 @@ function displayResults() {
       document.getElementById("id_96").disabled = true;
       document.getElementById("id_97").disabled = true;
       document.getElementById("id_98").disabled = true;
+      document.getElementById("id_99").disabled = true;
       document.getElementById("id_100").disabled = true;
       document.getElementById("id_101").disabled = true;
       document.getElementById("id_102").disabled = true;
+      document.getElementById("id_103").disabled = true;
       if (vRHELmajor == "6") {
 // HANA 1.0 RHEL 6.x
          document.getElementById("id_Cloud_on").disabled = true;
@@ -842,7 +874,7 @@ function displayResults() {
 "<a href=\"https://me.sap.com/notes/2021789\">Latest rev: HANA 1.0 SPS12 rev 122.35</a>." + "<br>" +
 "HANA 1.0 <b>SPS12</b>: GCC 4 ---&gt; <a href=\"https://me.sap.com/notes/3057467\">No package compat-sap-c++-* required.</a><br>";
             document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 4.8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL7\">Kernel Version: 3.10.0-327</a>. <a href=\"https://access.redhat.com/support/policy/updates/errata#Extended_Update_Support\">E4S available; support for EUS ended November 30, 2017; support for E4S ended November 30, 2019</a>";
-            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 4.8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL7\">Kernel Version: 3.10.0-514</a>. <a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">E4S available; support ended November 30, 2020</a>";
+            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 4.8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL7\">Kernel Version: 3.10.0-514</a>. <a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S available; support ended November 30, 2020</a>";
          }
          else if (vRHEL == "7.4") {
 // HANA 1.0 RHEL 7.4
@@ -851,7 +883,7 @@ function displayResults() {
             document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 1.0 SPS12 rev 122.14 and newer</a>" + ".&nbsp;" +
 "<a href=\"https://me.sap.com/notes/2021789\">Latest rev: HANA 1.0 SPS12 rev 122.35</a>." + "<br>" +
 "HANA 1.0 <b>SPS12</b>: GCC 4 ---&gt; <a href=\"https://me.sap.com/notes/3057467\">No package compat-sap-c++-* required.</a><br>";
-            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 4.8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL7\">Kernel Version: 3.10.0-693</a>. <a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">E4S available; support ended August 31, 2021</a>";
+            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 4.8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL7\">Kernel Version: 3.10.0-693</a>. <a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S available; support ended August 31, 2021</a>";
          }
          else if (vRHEL == "7.5") {
 // HANA 1.0 RHEL 7.5
@@ -872,7 +904,7 @@ function displayResults() {
             document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 1.0 SPS12 rev 122.23 and newer</a>" + ".&nbsp;" +
 "<a href=\"https://me.sap.com/notes/2021789\">Latest rev: HANA 1.0 SPS12 rev 122.35</a>." + "<br>" +
 "HANA 1.0 <b>SPS12</b>: GCC 4 ---&gt; <a href=\"https://me.sap.com/notes/3057467\">No package compat-sap-c++-* required.</a><br>";
-            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 4.8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL7\">Kernel Version: 3.10.0-957</a>. <a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">E4S available; support ended October 31, 2022</a>";
+            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 4.8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL7\">Kernel Version: 3.10.0-957</a>. <a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S available; support ended October 31, 2022</a>";
          }
          else if (vRHEL == "7.7") {
 // HANA 1.0 RHEL 7.7
@@ -886,7 +918,7 @@ function displayResults() {
 "HANA 1.0 <b>SPS12</b>: GCC 4 ---&gt; <a href=\"https://me.sap.com/notes/3057467\">No package compat-sap-c++-* required.</a><br>";
             document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 4.8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL7\">Kernel Version: 3.10.0-1062</a>. " +
 "<a href=\"https://me.sap.com/notes/2292690\">Minimum required: 3.10.0-1062.21.1</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">E4S available; support ended August 30, 2023</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S available; support ended August 30, 2023</a>";
          }
          else if (vRHEL == "7.9") {
 // HANA 1.0 RHEL 7.9
@@ -1073,7 +1105,7 @@ function displayResults() {
 "HANA 2.0 <b>SPS01</b>: " + gcc5_compat_sap_req + ". <b>SPS02</b> and <b>SPS03</b>: " + gcc6_compat_sap_req + ".<br>";
                   document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 4.8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL7\">Kernel Version: 3.10.0-327</a>. " +
 "<a href=\"https://me.sap.com/notes/2292690\">Minimum required: 3.10.0-327.62.4.el7</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">E4S available; support ended November 30, 2019</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S available; support ended November 30, 2019</a>";
                }
                else if (vRHEL == "7.3") {
 // HANA 2.0 x86_64 RHEL 7.3
@@ -1086,7 +1118,7 @@ function displayResults() {
 "HANA 2.0 <b>SPS02</b> and <b>SPS03</b>: " + gcc6_compat_sap_req + ".<br>";
                   document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 4.8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL7\">Kernel Version: 3.10.0-514</a>. " +
 "<a href=\"https://me.sap.com/notes/2292690\">Minimum required: 3.10.0-514.36.5.el7</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">E4S available; support ended November 30, 2020</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S available; support ended November 30, 2020</a>";
                }
                else if (vRHEL == "7.4") {
 // HANA 2.0 x86_64 RHEL 7.4
@@ -1102,7 +1134,7 @@ function displayResults() {
 "HANA 2.0 <b>SPS02</b> and <b>SPS03</b>: " + gcc6_compat_sap_req + ". <b>SPS04</b>: " + gcc7_compat_sap_req + ".<br>";
                   document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 4.8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL7\">Kernel Version: 3.10.0-693</a>. " +
 "<a href=\"https://me.sap.com/notes/2812427\">Minimum required: 3.10.0-693.58.1</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">E4S available; support ended August 31, 2021</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S available; support ended August 31, 2021</a>";
                }
                else if (vRHEL == "7.6") {
 // HANA 2.0 x86_64 RHEL 7.6
@@ -1118,7 +1150,7 @@ function displayResults() {
 "HANA 2.0 <b>SPS03</b>: " + gcc6_compat_sap_req + ". <b>SPS04</b>: " + gcc7_compat_sap_req + ". <b>SPS05</b>: " + gcc9_compat_sap_req + ".<br>";
                   document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 4.8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL7\">Kernel Version: 3.10.0-957</a>. " +
 "<a href=\"https://me.sap.com/notes/2812427\">Minimum required: 3.10.0-957.35.1</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">E4S available; support ended October 31, 2022</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S available; support ended October 31, 2022</a>";
                }
                else if (vRHEL == "7.7") {
 // HANA 2.0 x86_64 RHEL 7.7
@@ -1131,7 +1163,7 @@ function displayResults() {
 "HANA 2.0 <b>SPS04</b>: " + gcc7_compat_sap_req + ". <b>SPS05</b>: " + gcc9_compat_sap_req + ".<br>";
                   document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 4.8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL7\">Kernel Version: 3.10.0-1062</a>. " +
 "<a href=\"https://me.sap.com/notes/2292690\">Minimum required: 3.10.0-1062.21.1</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">E4S available; support ended August 30, 2023</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S available; support ended August 30, 2023</a>";
                }
                else if (vRHEL == "7.9") {
 // HANA 2.0 x86_64 RHEL 7.9 part 1
@@ -1225,7 +1257,7 @@ function displayResults() {
                   document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not supported for RHEL " + vRHEL + " on " + vArch + "</a>" + "<br><br>";
                   document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
                   document.getElementById("idSubscription").innerHTML = "";
-                  document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 4.8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL7\">Kernel Version: 3.10.0-327</a>. <a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">E4S available; support ended November 30, 2019</a>";
+                  document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 4.8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL7\">Kernel Version: 3.10.0-327</a>. <a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S available; support ended November 30, 2019</a>";
                   document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + " on " + vArch + ".";
                   document.getElementById("titleCommands").innerHTML = "";
                   document.getElementById("idRepos").innerHTML = "";
@@ -1241,7 +1273,7 @@ function displayResults() {
 "HANA 2.0 <b>SPS02</b> and <b>SPS03</b>: " + gcc6_compat_sap_req + ".<br>";
                      document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 4.8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL7\">Kernel Version: 3.10.0-514</a>. " +
 "<a href=\"https://me.sap.com/notes/2292690\">Minimum required: 3.10.0-514.36.5.el7</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">E4S available; support ended November 30, 2020</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S available; support ended November 30, 2020</a>";
                   }
                   else if (vRHEL == "7.4") {
 // HANA 2.0 ppc64le RHEL 7.4
@@ -1251,7 +1283,7 @@ function displayResults() {
 "HANA 2.0 <b>SPS02</b> and <b>SPS03</b>: " + gcc6_compat_sap_req + ". <b>SPS04</b>: " + gcc7_compat_sap_req + ".<br>";
                      document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 4.8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL7\">Kernel Version: 3.10.0-693</a>. " +
 "<a href=\"https://me.sap.com/notes/2812427\">Minimum required: 3.10.0-693.58.1</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">E4S available; support ended August 31, 2021</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S available; support ended August 31, 2021</a>";
                   }
                   else if (vRHEL == "7.6") {
 // HANA 2.0 ppc64le RHEL 7.6
@@ -1261,7 +1293,7 @@ function displayResults() {
 "HANA 2.0 <b>SPS03</b>: " + gcc6_compat_sap_req + ". <b>SPS04</b>: " + gcc7_compat_sap_req + ". <b>SPS05</b>: " + gcc9_compat_sap_req + ".<br>";
                      document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 4.8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL7\">Kernel Version: 3.10.0-957</a>. " +
 "<a href=\"https://me.sap.com/notes/2812427\">Minimum required: 3.10.0-957.35.1</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">E4S available; support ended October 31, 2022</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S available; support ended October 31, 2022</a>";
                   }
                   else if (vRHEL == "7.7") {
 // HANA 2.0 ppc64le RHEL 7.7
@@ -1271,7 +1303,7 @@ function displayResults() {
 "HANA 2.0 <b>SPS04</b>: " + gcc7_compat_sap_req + ". <b>SPS05</b>: " + gcc9_compat_sap_req + ".<br>";
                      document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 4.8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL7\">Kernel Version: 3.10.0-1062</a>. " +
 "<a href=\"https://me.sap.com/notes/2292690\">Minimum required: 3.10.0-1062.26.1</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">E4S available; support ended August 30, 2023</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S available; support ended August 30, 2023</a>";
                   }
                   else if (vRHEL == "7.9") {
 // HANA 2.0 ppc64le RHEL 7.9 part 1
@@ -1470,7 +1502,7 @@ function displayResults() {
               rhel_kernel[vRHEL].initial_version + "</a>. " +
               "<a href=\"https://me.sap.com/notes/2777782\">Minimum required: " +
               rhel_kernel[vRHEL].min_version_for_hana[vArch] + "</a>. " +
-              "<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">E4S " +
+              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S " +
               rhel_kernel[vRHEL].e4s + "; support " +
               rhel_kernel[vRHEL].support + " " +
               rhel_kernel[vRHEL].end_of_support + "</a>";
@@ -1717,7 +1749,7 @@ function displayResults() {
               rhel_kernel[vRHEL].initial_version + "</a>. " +
               "<a href=\"https://me.sap.com/notes/2777782\">Minimum required: " +
               rhel_kernel[vRHEL].min_version_for_hana[vArch] + "</a>. " +
-              "<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">E4S " +
+              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S " +
               rhel_kernel[vRHEL].e4s + "; support " +
               rhel_kernel[vRHEL].support + " " +
               rhel_kernel[vRHEL].end_of_support + "</a>";
@@ -1781,7 +1813,7 @@ function displayResults() {
             document.getElementById("id_Repo_type_eus").disabled = false;
             document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not yet supported for RHEL " + vRHEL + "</a>" + "<br><br>";
             document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">" + e4s_98 + "; support " + end_of_support_98 + "</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_98 + "; support " + end_of_support_98 + "</a>";
             document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
             document.getElementById("idSubscription").innerHTML = "";
             document.getElementById("titleRepos").innerHTML = vSAP + " is not yet supported for RHEL " + vRHEL + ".";
@@ -1793,7 +1825,8 @@ function displayResults() {
          else if (vRHEL == "9.1" ||
                   vRHEL == "9.3" ||
                   vRHEL == "9.5" ||
-                  vRHEL == "9.7") {
+                  vRHEL == "9.7" ||
+                  vRHEL == "9.9") {
             document.getElementById("id_Repo_type_e4s").disabled = true;
             document.getElementById("id_Repo_type_eus").disabled = true;
             document.getElementById("id_Repo_type_normal").checked = true;
@@ -1801,7 +1834,7 @@ function displayResults() {
             if (vRHEL == "9.1") {
                document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not supported for RHEL " + vRHEL + "</a>" + "<br><br>";
                document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">" + e4s_91 + "; support " + end_of_support_91 + "</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_91 + "; support " + end_of_support_91 + "</a>";
                document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
                document.getElementById("idSubscription").innerHTML = "";
                document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
@@ -1814,7 +1847,7 @@ function displayResults() {
             else if (vRHEL == "9.3" ) {
                document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not supported for RHEL " + vRHEL + "</a>" + "<br><br>";
                document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">" + e4s_93 + "; support " + end_of_support_93 + "</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_93 + "; support " + end_of_support_93 + "</a>";
                document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
                document.getElementById("idSubscription").innerHTML = "";
                document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
@@ -1827,7 +1860,7 @@ function displayResults() {
             else if (vRHEL == "9.5" ) {
                document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not supported for RHEL " + vRHEL + "</a>" + "<br><br>";
                document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">" + e4s_95 + "; support " + end_of_support_95 + "</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_95 + "; support " + end_of_support_95 + "</a>";
                document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
                document.getElementById("idSubscription").innerHTML = "";
                document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
@@ -1840,7 +1873,19 @@ function displayResults() {
             else if (vRHEL == "9.7" ) {
                document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not supported for RHEL " + vRHEL + "</a>" + "<br><br>";
                document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">" + e4s_97 + "; support " + end_of_support_97 + "</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_97 + "; support " + end_of_support_97 + "</a>";
+               document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
+               document.getElementById("idSubscription").innerHTML = "";
+               document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
+               document.getElementById("idRepos").innerHTML = "";
+               document.getElementById("titleCommands").innerHTML = "";
+               document.getElementById("idSubsriptionManagerReleaseSet").innerHTML = "";
+               document.getElementById("idSubsriptionManagerReposEnable").innerHTML = "";
+            }
+            else if (vRHEL == "9.9" ) {
+               document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not supported for RHEL " + vRHEL + "</a>" + "<br><br>";
+               document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_99 + "; support " + end_of_support_99 + "</a>";
                document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
                document.getElementById("idSubscription").innerHTML = "";
                document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
@@ -1866,7 +1911,7 @@ function displayResults() {
                  rhel_kernel[vRHEL].initial_version + "</a>. " +
                  "<a href=\"https://me.sap.com/notes/3562919\">Minimum required: " +
                  rhel_kernel[vRHEL].min_version_for_hana[vArch] + "</a>. " +
-                 "<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">E4S " +
+                 "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S " +
                  rhel_kernel[vRHEL].e4s + "; support " +
                  rhel_kernel[vRHEL].support + " " +
                  rhel_kernel[vRHEL].end_of_support + "</a>";
@@ -1882,7 +1927,7 @@ function displayResults() {
                  rhel_kernel[vRHEL].initial_version + "</a>. " +
                  "<a href=\"https://me.sap.com/notes/3562919\">Minimum required: " +
                  rhel_kernel[vRHEL].min_version_for_hana[vArch] + "</a>. " +
-                 "<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">E4S " +
+                 "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S " +
                  rhel_kernel[vRHEL].e4s + "; support " +
                  rhel_kernel[vRHEL].support + " " +
                  rhel_kernel[vRHEL].end_of_support + "</a>";
@@ -1951,7 +1996,32 @@ function displayResults() {
               rhel_kernel[vRHEL].gcc +
               "</b></a>. <a href=\"https://access.redhat.com/articles/red-hat-enterprise-linux-release-dates#RHEL10\">Kernel Version: " +
               rhel_kernel[vRHEL].initial_version + "</a>. " +
-              "<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">E4S " +
+              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S " +
+              rhel_kernel[vRHEL].e4s + "; support " +
+              rhel_kernel[vRHEL].support + " " +
+              rhel_kernel[vRHEL].end_of_support + "</a>";
+//            e4s_101 +
+//            "; support " +
+//            end_of_support_101 +
+//            "</a>";
+            document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
+            document.getElementById("idSubscription").innerHTML = "";
+            document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
+            document.getElementById("idRepos").innerHTML = "";
+            document.getElementById("titleCommands").innerHTML = "";
+            document.getElementById("idSubsriptionManagerReleaseSet").innerHTML = "";
+            document.getElementById("idSubsriptionManagerReposEnable").innerHTML = "";
+         }
+// HANA 2.0 RHEL 10.3 not supported
+         else if (vRHEL == "10.3") {
+            document.getElementById("id_Repo_type_e4s").disabled = true;
+            document.getElementById("id_Repo_type_eus").disabled = true;
+            document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not supported for RHEL " + vRHEL + "</a>" + "<br><br>";
+            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC "+
+              rhel_kernel[vRHEL].gcc +
+              "</b></a>. <a href=\"https://access.redhat.com/articles/red-hat-enterprise-linux-release-dates#RHEL10\">Kernel Version: " +
+              rhel_kernel[vRHEL].initial_version + "</a>. " +
+              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S " +
               rhel_kernel[vRHEL].e4s + "; support " +
               rhel_kernel[vRHEL].support + " " +
               rhel_kernel[vRHEL].end_of_support + "</a>";
@@ -2335,7 +2405,7 @@ function displayResults() {
             document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL7\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. <a href=\"https://access.redhat.com/support/policy/updates/errata#Extended_Update_Support\">E4S not required; support for E4S " + end_of_support_81 + "</a>";
          }
          else if (vRHEL == "8.2") {
-            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL8\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. <a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">E4S not required; support for E4S " + end_of_support_82 + "</a>";
+            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL8\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. <a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S not required; support for E4S " + end_of_support_82 + "</a>";
          }
          else if (vRHEL == "8.3") {
             document.getElementById("id_Repo_type_e4s").disabled = true;
@@ -2499,51 +2569,58 @@ function displayResults() {
          }
          if (vRHEL == "9.0") {
             document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\"> E4S not required; support for E4S " + end_of_support_90 + "</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\"> E4S not required; support for E4S " + end_of_support_90 + "</a>";
          }
          else if (vRHEL == "9.1") {
             document.getElementById("id_Repo_type_e4s").disabled = true;
             document.getElementById("id_Repo_type_eus").disabled = true;
             document.getElementById("id_Repo_type_normal").checked = true;
             document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">" + e4s_91 + "; support " + end_of_support_91 + "</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_91 + "; support " + end_of_support_91 + "</a>";
          }
          else if (vRHEL == "9.2") {
             document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">" + e4s_92 + "; support " + end_of_support_92 + "</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_92 + "; support " + end_of_support_92 + "</a>";
          }
          else if (vRHEL == "9.3") {
             document.getElementById("id_Repo_type_e4s").disabled = true;
             document.getElementById("id_Repo_type_eus").disabled = true;
             document.getElementById("id_Repo_type_normal").checked = true;
             document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">" + e4s_93 + "; support " + end_of_support_93 + "</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_93 + "; support " + end_of_support_93 + "</a>";
          }
          else if (vRHEL == "9.4") {
             document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">" + e4s_94 + "; support " + end_of_support_94 + "</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_94 + "; support " + end_of_support_94 + "</a>";
          }
          else if (vRHEL == "9.5") {
             document.getElementById("id_Repo_type_e4s").disabled = true;
             document.getElementById("id_Repo_type_eus").disabled = true;
             document.getElementById("id_Repo_type_normal").checked = true;
             document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">" + e4s_95 + "; support " + end_of_support_95 + "</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_95 + "; support " + end_of_support_95 + "</a>";
          }
          else if (vRHEL == "9.6") {
             document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">" + e4s_96 + "; support " + end_of_support_96 + "</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_96 + "; support " + end_of_support_96 + "</a>";
          }
          else if (vRHEL == "9.7") {
             document.getElementById("id_Repo_type_e4s").disabled = true;
             document.getElementById("id_Repo_type_eus").disabled = true;
             document.getElementById("id_Repo_type_normal").checked = true;
             document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">" + e4s_97 + "; support " + end_of_support_97 + "</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_97 + "; support " + end_of_support_97 + "</a>";
          }
          else if (vRHEL == "9.8") {
             document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">" + e4s_98 + "; support " + end_of_support_98 + "</a>";
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_98 + "; support " + end_of_support_98 + "</a>";
+         }
+         else if (vRHEL == "9.9") {
+            document.getElementById("id_Repo_type_e4s").disabled = true;
+            document.getElementById("id_Repo_type_eus").disabled = true;
+            document.getElementById("id_Repo_type_normal").checked = true;
+            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_99 + "; support " + end_of_support_99 + "</a>";
          }
       }
       else if (vRHELmajor == "10") {
@@ -2601,22 +2678,29 @@ function displayResults() {
             document.getElementById("idSubsriptionManagerReposEnable").innerHTML = "";
          }
          if (vRHEL == "10.0") {
-            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 14</b></a>. <a href=\"https://access.redhat.com/articles/3078\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\"> E4S not required; support for E4S " + end_of_support_100 + "</a>";
+            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 14</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL10\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\"> E4S not required; support for E4S " + end_of_support_100 + "</a>";
          }
          else if (vRHEL == "10.1") {
             document.getElementById("id_Repo_type_e4s").disabled = true;
             document.getElementById("id_Repo_type_eus").disabled = true;
             document.getElementById("id_Repo_type_normal").checked = true;
-            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 14</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">" + e4s_101 + "; support " + end_of_support_101 + "</a>";
+            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 14</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL10\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_101 + "; support " + end_of_support_101 + "</a>";
          }
          else if (vRHEL == "10.2") {
             document.getElementById("id_Repo_type_e4s").disabled = false;
             document.getElementById("id_Repo_type_eus").disabled = false;
             document.getElementById("id_Repo_type_normal").checked = true;
-            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 14</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata#Update_Services_for_SAP_Solutions\">" + e4s_102 + "; support " + end_of_support_102 + "</a>";
+            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 14</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL10\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_102 + "; support " + end_of_support_102 + "</a>";
+         }
+         else if (vRHEL == "10.3") {
+            document.getElementById("id_Repo_type_e4s").disabled = true;
+            document.getElementById("id_Repo_type_eus").disabled = true;
+            document.getElementById("id_Repo_type_normal").checked = true;
+            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 14</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL10\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
+"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_103 + "; support " + end_of_support_103 + "</a>";
          }
       }
    }
