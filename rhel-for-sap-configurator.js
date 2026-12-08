@@ -228,6 +228,8 @@
 //       Mon Dec 07 2026
 // v1.29.1: Some layout and design changes
 //       Mon Dec 07 2026
+// v1.29.2: Fix SAP note link for minimum required RHEL 9 kernel version
+//       The Dec 08 2026
 
 function displaySelections() { // used for debugging
    var elem = document.getElementsByName('sapSelect');
@@ -1749,7 +1751,7 @@ function displayResults() {
               rhel_kernel[vRHEL].gcc +
               "</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " +
               rhel_kernel[vRHEL].initial_version + "</a>. " +
-              "<a href=\"https://me.sap.com/notes/2777782\">Minimum required: " +
+              "<a href=\"https://me.sap.com/notes/3108302\">Minimum required: " +
               rhel_kernel[vRHEL].min_version_for_hana[vArch] + "</a>. " +
               "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S " +
               rhel_kernel[vRHEL].e4s + "; support " +
