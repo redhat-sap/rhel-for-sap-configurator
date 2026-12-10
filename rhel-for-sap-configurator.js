@@ -230,6 +230,8 @@
 //       Mon Dec 07 2026
 // v1.29.2: Fix SAP note link for minimum required RHEL 9 kernel version
 //       The Dec 08 2026
+// v1.30.0: SAP note 2235581: support for HANA on RHEL 9.8 on x86_64 and ppc64le; code optimizations
+//       The Dec 10 2026
 
 function displaySelections() { // used for debugging
    var elem = document.getElementsByName('sapSelect');
@@ -583,8 +585,8 @@ function displayResults() {
          "support": "ends",
          "e4s": "available",
          "min_version_for_hana": {
-            "x86_64": "N/A",
-            "ppc64le": "N/A"
+            "x86_64": "5.14.0-687.64.1.el9_8",
+            "ppc64le": "5.14.0-687.64.1.el9_8"
          }
       },
       "9.9": {
@@ -635,7 +637,7 @@ function displayResults() {
          "gcc": "14",
          "initial_version": "6.12.0-264.9.1.el10_3",
          "end_of_support": "April 30, 2027",
-         "support": "ended",
+         "support": "ends",
          "e4s": "not available",
          "min_version_for_hana": {
             "x86_64": "N/A",
@@ -1487,6 +1489,7 @@ function displayResults() {
             document.getElementById("idSubsriptionManagerReleaseSet").innerHTML = "";
             document.getElementById("idSubsriptionManagerReposEnable").innerHTML = "";
          }
+// HANA 2.0 RHEL 8.x
          else if (vRHEL == "8.0" ||
                   vRHEL == "8.1" ||
                   vRHEL == "8.2" ||
@@ -1708,10 +1711,12 @@ function displayResults() {
             document.getElementById("idSubsriptionManagerReleaseSet").innerHTML = "";
             document.getElementById("idSubsriptionManagerReposEnable").innerHTML = "";
          }
+// HANA 2.0 RHEL 9.x
          else if (vRHEL == "9.0" ||
                   vRHEL == "9.2" ||
                   vRHEL == "9.4" ||
-                  vRHEL == "9.6") {
+                  vRHEL == "9.6" ||
+                  vRHEL == "9.8") {
             document.getElementById("id_Repo_type_e4s").disabled = false;
             document.getElementById("id_Repo_type_eus").disabled = false;
 // HANA 2.0 RHEL 9.0
@@ -1745,7 +1750,13 @@ function displayResults() {
                  "<a href=\"https://me.sap.com/notes/2378962\">Latest rev: " + last_hana2_sps08 + "</a>." + "<br>" +
                  "HANA 2.0 <b>SPS05</b>: " + gcc9_compat_sap_not_req + ". <b>SPS07</b>: " + gcc11_compat_sap_not_req + ". <b>SPS08</b>: " + gcc13_compat_sap_req + ".<br>";
             }
-// HANA 2.0 RHEL 9.0 + 9.2 + 9.4 + 9.6
+// HANA 2.0 RHEL 9.8
+            else if (vRHEL == "9.8") {
+               document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 SPS07 from rev 79.11, and SPS08 from rev 89.05</a>" + ".&nbsp;" +
+                 "<a href=\"https://me.sap.com/notes/2378962\">Latest rev: " + last_hana2_sps08 + "</a>." + "<br>" +
+                 "HANA 2.0 <b>SPS07</b>: " + gcc11_compat_sap_not_req + ". <b>SPS08</b>: " + gcc13_compat_sap_req + ".<br>";
+            }
+// HANA 2.0 RHEL 9.0 + 9.2 + 9.4 + 9.6 + 9.8
             document.getElementById("idSubscription").innerHTML = "<a href=\"https://access.redhat.com/solutions/3082481\">" + rhel_for_sap_solutions_subscription[vArch] + "</a>";
             document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC " +
               rhel_kernel[vRHEL].gcc +
@@ -1812,20 +1823,21 @@ function displayResults() {
               _haText;
          }
 // HANA 2.0 RHEL 9.8 not yet supported
-         else if (vRHEL == "9.8") {
-            document.getElementById("id_Repo_type_e4s").disabled = false;
-            document.getElementById("id_Repo_type_eus").disabled = false;
-            document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not yet supported for RHEL " + vRHEL + "</a>" + "<br><br>";
-            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_98 + "; support " + end_of_support_98 + "</a>";
-            document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
-            document.getElementById("idSubscription").innerHTML = "";
-            document.getElementById("titleRepos").innerHTML = vSAP + " is not yet supported for RHEL " + vRHEL + ".";
-            document.getElementById("idRepos").innerHTML = "";
-            document.getElementById("titleCommands").innerHTML = "";
-            document.getElementById("idSubsriptionManagerReleaseSet").innerHTML = "";
-            document.getElementById("idSubsriptionManagerReposEnable").innerHTML = "";
-         }
+//         else if (vRHEL == "9.8") {
+//            document.getElementById("id_Repo_type_e4s").disabled = false;
+//            document.getElementById("id_Repo_type_eus").disabled = false;
+//            document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not yet supported for RHEL " + vRHEL + "</a>" + "<br><br>";
+//            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
+//"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_98 + "; support " + end_of_support_98 + "</a>";
+//            document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
+//            document.getElementById("idSubscription").innerHTML = "";
+//            document.getElementById("titleRepos").innerHTML = vSAP + " is not yet supported for RHEL " + vRHEL + ".";
+//            document.getElementById("idRepos").innerHTML = "";
+//            document.getElementById("titleCommands").innerHTML = "";
+//            document.getElementById("idSubsriptionManagerReleaseSet").innerHTML = "";
+//            document.getElementById("idSubsriptionManagerReposEnable").innerHTML = "";
+//         }
+// HANA 2.0 RHEL 9.1, 9.3, 9.5, 9.7, 9.9
          else if (vRHEL == "9.1" ||
                   vRHEL == "9.3" ||
                   vRHEL == "9.5" ||
@@ -1834,70 +1846,22 @@ function displayResults() {
             document.getElementById("id_Repo_type_e4s").disabled = true;
             document.getElementById("id_Repo_type_eus").disabled = true;
             document.getElementById("id_Repo_type_normal").checked = true;
-// HANA 2.0 RHEL 9.1
-            if (vRHEL == "9.1") {
-               document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not supported for RHEL " + vRHEL + "</a>" + "<br><br>";
-               document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_91 + "; support " + end_of_support_91 + "</a>";
-               document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
-               document.getElementById("idSubscription").innerHTML = "";
-               document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
-               document.getElementById("idRepos").innerHTML = "";
-               document.getElementById("titleCommands").innerHTML = "";
-               document.getElementById("idSubsriptionManagerReleaseSet").innerHTML = "";
-               document.getElementById("idSubsriptionManagerReposEnable").innerHTML = "";
-            }
-// HANA 2.0 RHEL 9.3
-            else if (vRHEL == "9.3" ) {
-               document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not supported for RHEL " + vRHEL + "</a>" + "<br><br>";
-               document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_93 + "; support " + end_of_support_93 + "</a>";
-               document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
-               document.getElementById("idSubscription").innerHTML = "";
-               document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
-               document.getElementById("idRepos").innerHTML = "";
-               document.getElementById("titleCommands").innerHTML = "";
-               document.getElementById("idSubsriptionManagerReleaseSet").innerHTML = "";
-               document.getElementById("idSubsriptionManagerReposEnable").innerHTML = "";
-            }
-// HANA 2.0 RHEL 9.5
-            else if (vRHEL == "9.5" ) {
-               document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not supported for RHEL " + vRHEL + "</a>" + "<br><br>";
-               document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_95 + "; support " + end_of_support_95 + "</a>";
-               document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
-               document.getElementById("idSubscription").innerHTML = "";
-               document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
-               document.getElementById("idRepos").innerHTML = "";
-               document.getElementById("titleCommands").innerHTML = "";
-               document.getElementById("idSubsriptionManagerReleaseSet").innerHTML = "";
-               document.getElementById("idSubsriptionManagerReposEnable").innerHTML = "";
-            }
-// HANA 2.0 RHEL 9.7
-            else if (vRHEL == "9.7" ) {
-               document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not supported for RHEL " + vRHEL + "</a>" + "<br><br>";
-               document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_97 + "; support " + end_of_support_97 + "</a>";
-               document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
-               document.getElementById("idSubscription").innerHTML = "";
-               document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
-               document.getElementById("idRepos").innerHTML = "";
-               document.getElementById("titleCommands").innerHTML = "";
-               document.getElementById("idSubsriptionManagerReleaseSet").innerHTML = "";
-               document.getElementById("idSubsriptionManagerReposEnable").innerHTML = "";
-            }
-            else if (vRHEL == "9.9" ) {
-               document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not supported for RHEL " + vRHEL + "</a>" + "<br><br>";
-               document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 11</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
-"<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_99 + "; support " + end_of_support_99 + "</a>";
-               document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
-               document.getElementById("idSubscription").innerHTML = "";
-               document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
-               document.getElementById("idRepos").innerHTML = "";
-               document.getElementById("titleCommands").innerHTML = "";
-               document.getElementById("idSubsriptionManagerReleaseSet").innerHTML = "";
-               document.getElementById("idSubsriptionManagerReposEnable").innerHTML = "";
-            }
+            document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not supported for RHEL " + vRHEL + "</a>" + "<br><br>";
+            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC " +
+              rhel_kernel[vRHEL].gcc +
+              "</b></a>. <a href=\"https://access.redhat.com/articles/red-hat-enterprise-linux-release-dates#RHEL9\">Kernel Version: " +
+              rhel_kernel[vRHEL].initial_version + "</a>. " +
+              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + "E4S " +
+              rhel_kernel[vRHEL].e4s +
+              "; end of support: " +
+              rhel_kernel[vRHEL].end_of_support + "</a>.";
+            document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
+            document.getElementById("idSubscription").innerHTML = "";
+            document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
+            document.getElementById("idRepos").innerHTML = "";
+            document.getElementById("titleCommands").innerHTML = "";
+            document.getElementById("idSubsriptionManagerReleaseSet").innerHTML = "";
+            document.getElementById("idSubsriptionManagerReposEnable").innerHTML = "";
          }
 // HANA 2.0 RHEL 10.0
          else if (vRHEL == "10.0" ||
@@ -1991,48 +1955,20 @@ function displayResults() {
               "--enable=\"" + "rhel-" + vRHELmajor + "-for-" + vArch + _sap_netweaver + vRepoType + _rhui + "-rpms" + "\"" +
               _haText;
          }
-// HANA 2.0 RHEL 10.1 not supported
-         else if (vRHEL == "10.1") {
+// HANA 2.0 RHEL 10.1, 10.3
+         else if (vRHEL == "10.1" ||
+                  vRHEL == "10.3") {
             document.getElementById("id_Repo_type_e4s").disabled = true;
             document.getElementById("id_Repo_type_eus").disabled = true;
             document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not supported for RHEL " + vRHEL + "</a>" + "<br><br>";
-            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC "+
+            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC " +
               rhel_kernel[vRHEL].gcc +
               "</b></a>. <a href=\"https://access.redhat.com/articles/red-hat-enterprise-linux-release-dates#RHEL10\">Kernel Version: " +
               rhel_kernel[vRHEL].initial_version + "</a>. " +
-              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S " +
-              rhel_kernel[vRHEL].e4s + "; support " +
-              rhel_kernel[vRHEL].support + " " +
-              rhel_kernel[vRHEL].end_of_support + "</a>";
-//            e4s_101 +
-//            "; support " +
-//            end_of_support_101 +
-//            "</a>";
-            document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
-            document.getElementById("idSubscription").innerHTML = "";
-            document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
-            document.getElementById("idRepos").innerHTML = "";
-            document.getElementById("titleCommands").innerHTML = "";
-            document.getElementById("idSubsriptionManagerReleaseSet").innerHTML = "";
-            document.getElementById("idSubsriptionManagerReposEnable").innerHTML = "";
-         }
-// HANA 2.0 RHEL 10.3 not supported
-         else if (vRHEL == "10.3") {
-            document.getElementById("id_Repo_type_e4s").disabled = true;
-            document.getElementById("id_Repo_type_eus").disabled = true;
-            document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not supported for RHEL " + vRHEL + "</a>" + "<br><br>";
-            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC "+
-              rhel_kernel[vRHEL].gcc +
-              "</b></a>. <a href=\"https://access.redhat.com/articles/red-hat-enterprise-linux-release-dates#RHEL10\">Kernel Version: " +
-              rhel_kernel[vRHEL].initial_version + "</a>. " +
-              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S " +
-              rhel_kernel[vRHEL].e4s + "; support " +
-              rhel_kernel[vRHEL].support + " " +
-              rhel_kernel[vRHEL].end_of_support + "</a>";
-//            e4s_101 +
-//            "; support " +
-//            end_of_support_101 +
-//            "</a>";
+              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + "E4S " +
+              rhel_kernel[vRHEL].e4s +
+              "; end of support: " +
+              rhel_kernel[vRHEL].end_of_support + "</a>.";
             document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
             document.getElementById("idSubscription").innerHTML = "";
             document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
