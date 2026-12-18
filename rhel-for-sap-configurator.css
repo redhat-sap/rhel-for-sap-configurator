@@ -12,6 +12,7 @@
 
 .parent span {
   display: inline-block;
+  vertical-align: top;
 }
 
 p {
@@ -105,3 +106,23 @@ h2 {
 .top15 { margin-top:15px; }
 .top20 { margin-top:20px; }
 .top30 { margin-top:30px; }
+
+.copyable {
+  user-select: all;
+  cursor: pointer;
+  color: blue;
+  font-family: "Courier New", Courier, monospace;
+  text-decoration: none;
+}
+
+.parent .copied-msg {
+  display: none;
+  position: absolute;
+  margin-left: -40px;
+  margin-top: 18px;   /* about one line down */
+  padding: 0 4px;
+  background: white;
+  color: green;
+  font-size: 12px;
+  white-space: nowrap;
+}

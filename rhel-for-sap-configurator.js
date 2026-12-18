@@ -234,6 +234,10 @@
 //       The Dec 10 2026
 // v1.31.0: SAP note 2378962: last HANA SPS08 rev is 089.07.
 //       The Dec 16 2026
+// v1.32.0: Restructuring part 1, to prepare for adding max. Python and Ansible versions
+//       The Dec 18 2026
+// v2.0.0: Also display the highest Ansible and Python package version for many RHEL minor releases
+//       The Dec 18 2026
 
 function displaySelections() { // used for debugging
    var elem = document.getElementsByName('sapSelect');
@@ -370,13 +374,331 @@ function displayResults() {
    end_of_support_101 = "ended April 30, 2026";
    end_of_support_102 = "ends May 31, 2030";
    end_of_support_103 = "ends April 30, 2027";
+   rhel_sap = {
+      "8": {
+         "gcc": "8",
+         "sap_note_number_hana": "2777782",
+         "0": {
+            "initial_version": "4.18.0-80",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
+            "end_of_support": "December 31, 2020",
+            "support": "ended",
+            "e4s": "available",
+            "min_version_for_hana": {
+               "x86_64": "4.18.0-80",
+               "ppc64le": "4.18.0-80.15.1.el8_0"
+            }
+         },
+         "1": {
+            "initial_version": "4.18.0-147",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
+            "end_of_support": "December 31, 2020",
+            "support": "ended",
+            "e4s": "available",
+            "min_version_for_hana": {
+               "x86_64": "4.18.0-80",
+               "ppc64le": "4.18.0-80.15.1.el8_0"
+            }
+         },
+         "2": {
+            "initial_version": "4.18.0-193",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
+            "end_of_support": "April 30, 2024",
+            "support": "ended",
+            "e4s": "available",
+            "min_version_for_hana": {
+               "x86_64": "4.18.0-193.40.1.el8_2",
+               "ppc64le": "4.18.0-193.40.1.el8_2"
+            }
+         },
+         "3": {
+            "initial_version": "4.18.0-240",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
+            "end_of_support": "April 30, 2021",
+            "support": "ended",
+            "e4s": "not available",
+            "min_version_for_hana": {
+               "x86_64": "N/A",
+               "ppc64le": "N/A"
+            }
+         },
+         "4": {
+            "initial_version": "4.18.0-305",
+            "max_python_version": "3.9.2-2.module+el8.4.0+22379+dcc60181.4",
+            "max_ansible_version": "2.9.27-1.el8ae",
+            "end_of_support": "May 31, 2025",
+            "support": "ended",
+            "e4s": "available",
+            "min_version_for_hana": {
+               "x86_64": "4.18.0-305.3.1.el8_4",
+               "ppc64le": "4.18.0-305.17.1.el8_4"
+            }
+         },
+         "5": {
+            "initial_version": "4.18.0-348",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
+            "end_of_support": "April 30, 2022",
+            "support": "ended",
+            "e4s": "not available",
+            "min_version_for_hana": {
+               "x86_64": "N/A",
+               "ppc64le": "N/A"
+            }
+         },
+         "6": {
+            "initial_version": "4.18.0-372.9.1",
+            "max_python_version": "3.9.7-2.module+el8.6.0+23509+173bdf95.5",
+            "max_ansible_version": "2.12.2-4.el8_6",
+            "end_of_support": "May 31, 2026",
+            "support": "ended",
+            "e4s": "available",
+            "min_version_for_hana": {
+               "x86_64": "4.18.0-372.9.1.el8",
+               "ppc64le": "4.18.0-372.32.1.el8_6"
+            }
+         },
+         "7": {
+            "initial_version": "4.18.0-425.3.1",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
+            "end_of_support": "April 30, 2023",
+            "support": "ended",
+            "e4s": "not available",
+            "min_version_for_hana": {
+               "x86_64": "N/A",
+               "ppc64le": "N/A"
+            }
+         },
+         "8": {
+            "initial_version": "4.18.0-477.10.1.el8_8",
+            "max_python_version": "3.9.16-1.module+el8.8.0+23491+7a06a3e6.5",
+            "max_ansible_version": "2.14.2-4.el8_8",
+            "end_of_support": "May 31, 2027",
+            "support": "ends",
+            "e4s": "available",
+            "min_version_for_hana": {
+               "x86_64": "4.18.0-477.13.1.el8_8",
+               "ppc64le": "4.18.0-477.13.1.el8_8"
+            }
+         },
+         "9": {
+            "initial_version": "4.18.0-513.5.1.el8_9",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
+            "end_of_support": "April 30, 2024",
+            "support": "ended",
+            "e4s": "not available",
+            "min_version_for_hana": {
+               "x86_64": "N/A",
+               "ppc64le": "N/A"
+            }
+         },
+         "10": {
+            "initial_version": "4.18.0-553.el8_10",
+            "max_python_version": "3.12.16-2.el8_10",
+            "max_ansible_version": "2.16.3-5.el8_10",
+            "end_of_support": "May 31, 2029",
+            "support": "ends",
+            "e4s": "not available",
+            "min_version_for_hana": {
+               "x86_64": "4.18.0-553.16.1.el8_10",
+               "ppc64le": "4.18.0-553.16.1.el8_10"
+            }
+         }
+      },
+      "9": {
+         "gcc": "11",
+         "sap_note_number_hana": "3108302",
+         "0": {
+            "initial_version": "5.14.0-70.13.1.el9_0",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
+            "end_of_support": "May 31, 2026",
+            "support": "ended",
+            "e4s": "available",
+            "min_version_for_hana": {
+               "x86_64": "5.14.0-70.22.1.el9_0",
+               "ppc64le": "5.14.0-70.43.1.el9_0"
+            }
+         },
+         "1": {
+            "initial_version": "5.14.0-162.6.1.el9_1",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
+            "end_of_support": "April 30, 2023",
+            "support": "ended",
+            "e4s": "not available",
+            "min_version_for_hana": {
+               "x86_64": "N/A",
+               "ppc64le": "N/A"
+            }
+         },
+         "2": {
+            "initial_version": "5.14.0-284.11.1.el9_2",
+            "max_python_version": "3.9.16-1.el9_2.16",
+            "max_ansible_version": "2.14.2-5.el9_2",
+            "end_of_support": "May 31, 2027",
+            "support": "ends",
+            "e4s": "available",
+            "min_version_for_hana": {
+               "x86_64": "5.14.0-284.25.1.el9_2",
+               "ppc64le": "5.14.0-284.25.1.el9_2"
+            }
+         },
+         "3": {
+            "initial_version": "5.14.0-362.8.1.el9_3",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
+            "end_of_support": "April 30, 2024",
+            "support": "ended",
+            "e4s": "not available",
+            "min_version_for_hana": {
+               "x86_64": "N/A",
+               "ppc64le": "N/A"
+            }
+         },
+         "4": {
+            "initial_version": "5.14.0-427.13.1.el9_4",
+            "max_python_version": "3.9.18-3.el9_4.15",
+            "max_ansible_version": "2.14.14-1.el9_4.1",
+            "end_of_support": "April 30, 2028",
+            "support": "ends",
+            "e4s": "available",
+            "min_version_for_hana": {
+               "x86_64": "5.14.0-427.16.1.el9_4",
+               "ppc64le": "5.14.0-427.16.1.el9_4"
+            }
+         },
+         "5": {
+            "initial_version": "5.14.0-503.11.1.el9_5",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
+            "end_of_support": "April 30, 2025",
+            "support": "ended",
+            "e4s": "not available",
+            "min_version_for_hana": {
+               "x86_64": "N/A",
+               "ppc64le": "N/A"
+            }
+         },
+         "6": {
+            "initial_version": "5.14.0-570.12.1.el9_6",
+            "max_python_version": "3.9.21-2.el9_6.8",
+            "max_ansible_version": "2.14.18-1.el9_6.1",
+            "end_of_support": "May 31, 2029",
+            "support": "ends",
+            "e4s": "available",
+            "min_version_for_hana": {
+               "x86_64": "5.14.0-570.17.1.el9_6",
+               "ppc64le": "5.14.0-570.17.1.el9_6"
+            }
+         },
+         "7": {
+            "initial_version": "5.14.0-611.5.1.el9_7",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
+            "end_of_support": "April 30, 2026",
+            "support": "ended",
+            "e4s": "not available",
+            "min_version_for_hana": {
+               "x86_64": "N/A",
+               "ppc64le": "N/A"
+            }
+         },
+         "8": {
+            "initial_version": "5.14.0-687.5.1.el9_8",
+            "max_python_version": "3.9.25-7.el9_8.6",
+            "max_ansible_version": "2.14.18-3.el9_8.1",
+            "end_of_support": "May 31, 2030",
+            "support": "ends",
+            "e4s": "available",
+            "min_version_for_hana": {
+               "x86_64": "5.14.0-687.64.1.el9_8",
+               "ppc64le": "5.14.0-687.64.1.el9_8"
+            }
+         },
+         "9": {
+            "initial_version": "5.14.0-741.14.1.el9_9",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
+            "end_of_support": "April 30, 2027",
+            "support": "ended",
+            "e4s": "not available",
+            "min_version_for_hana": {
+               "x86_64": "N/A",
+               "ppc64le": "N/A"
+            }
+         },
+      },
+      "10": {
+         "gcc": "14",
+         "sap_note_number_hana": "3108302",
+         "0": {
+            "initial_version": "6.12.0-55.9.1.el10_0",
+            "max_python_version": "3.12.9-2.el10_0.13",
+            "max_ansible_version": "2.16.14-1.el10_0.1",
+            "end_of_support": "May 31, 2029",
+            "support": "ends",
+            "e4s": "available",
+            "min_version_for_hana": {
+               "x86_64": "6.12.0-55.30.1.el10_0",
+               "ppc64le": "6.12.0-55.30.1.el10_0"
+            }
+         },
+         "1": {
+            "initial_version": "6.12.0-124.8.1.el10_1",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
+            "end_of_support": "April 30, 2026",
+            "support": "ended",
+            "e4s": "not available",
+            "min_version_for_hana": {
+               "x86_64": "N/A",
+               "ppc64le": "N/A"
+            }
+         },
+         "2": {
+            "initial_version": "6.12.0-211.7.1.el10_2",
+            "max_python_version": "3.12.15-1.el10_2.2",
+            "max_ansible_version": "2.16.16-2.el10_2.1",
+            "end_of_support": "May 31, 2030",
+            "support": "ends",
+            "e4s": "available",
+            "min_version_for_hana": {
+               "x86_64": "6.12.0-211.63.1.el10_2",
+               "ppc64le": "6.12.0-211.63.1.el10_2"
+            }
+         },
+         "3": {
+            "initial_version": "6.12.0-264.9.1.el10_3",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
+            "end_of_support": "April 30, 2027",
+            "support": "ends",
+            "e4s": "not available",
+            "min_version_for_hana": {
+               "x86_64": "N/A",
+               "ppc64le": "N/A"
+            }
+         },
+      }
+   };
+
    rhel_kernel = {
       "8.0": {
          "gcc": "8",
          "initial_version": "4.18.0-80",
+         "max_python_version": "N/A",
+         "max_ansible_version": "N/A",
          "end_of_support": "December 31, 2020",
          "support": "ended",
          "e4s": "available",
+         "sap_note_number_hana": "2777782",
          "min_version_for_hana": {
             "x86_64": "4.18.0-80",
             "ppc64le": "4.18.0-80.15.1.el8_0"
@@ -385,9 +707,12 @@ function displayResults() {
       "8.1": {
          "gcc": "8",
          "initial_version": "4.18.0-147",
+         "max_python_version": "N/A",
+         "max_ansible_version": "N/A",
          "end_of_support": "November 30, 2023",
          "support": "ended",
          "e4s": "available",
+         "sap_note_number_hana": "2777782",
          "min_version_for_hana": {
             "x86_64": "4.18.0-147.5.1.el8_1",
             "ppc64le": "4.18.0-147.5.1.el8_1"
@@ -396,9 +721,12 @@ function displayResults() {
       "8.2": {
          "gcc": "8",
          "initial_version": "4.18.0-193",
+         "max_python_version": "N/A",
+         "max_ansible_version": "N/A",
          "end_of_support": "April 30, 2024",
          "support": "ended",
          "e4s": "available",
+         "sap_note_number_hana": "2777782",
          "min_version_for_hana": {
             "x86_64": "4.18.0-193.40.1.el8_2",
             "ppc64le": "4.18.0-193.40.1.el8_2"
@@ -407,9 +735,12 @@ function displayResults() {
       "8.3": {
          "gcc": "8",
          "initial_version": "4.18.0-240",
+         "max_python_version": "N/A",
+         "max_ansible_version": "N/A",
          "end_of_support": "April 30, 2021",
          "support": "ended",
          "e4s": "not available",
+         "sap_note_number_hana": "2777782",
          "min_version_for_hana": {
             "x86_64": "N/A",
             "ppc64le": "N/A"
@@ -418,9 +749,12 @@ function displayResults() {
       "8.4": {
          "gcc": "8",
          "initial_version": "4.18.0-305",
+         "max_python_version": "N/A",
+         "max_ansible_version": "N/A",
          "end_of_support": "May 31, 2025",
          "support": "ended",
          "e4s": "available",
+         "sap_note_number_hana": "2777782",
          "min_version_for_hana": {
             "x86_64": "4.18.0-305.3.1.el8_4",
             "ppc64le": "4.18.0-305.17.1.el8_4"
@@ -429,9 +763,12 @@ function displayResults() {
       "8.5": {
          "gcc": "8",
          "initial_version": "4.18.0-348",
+         "max_python_version": "N/A",
+         "max_ansible_version": "N/A",
          "end_of_support": "April 30, 2022",
          "support": "ended",
          "e4s": "not available",
+         "sap_note_number_hana": "2777782",
          "min_version_for_hana": {
             "x86_64": "N/A",
             "ppc64le": "N/A"
@@ -440,9 +777,12 @@ function displayResults() {
       "8.6": {
          "gcc": "8",
          "initial_version": "4.18.0-372.9.1",
+         "max_python_version": "N/A",
+         "max_ansible_version": "N/A",
          "end_of_support": "May 31, 2026",
          "support": "ended",
          "e4s": "available",
+         "sap_note_number_hana": "2777782",
          "min_version_for_hana": {
             "x86_64": "4.18.0-372.9.1.el8",
             "ppc64le": "4.18.0-372.32.1.el8_6"
@@ -451,9 +791,12 @@ function displayResults() {
       "8.7": {
          "gcc": "8",
          "initial_version": "4.18.0-425.3.1",
+         "max_python_version": "N/A",
+         "max_ansible_version": "N/A",
          "end_of_support": "April 30, 2023",
          "support": "ended",
          "e4s": "not available",
+         "sap_note_number_hana": "2777782",
          "min_version_for_hana": {
             "x86_64": "N/A",
             "ppc64le": "N/A"
@@ -462,9 +805,12 @@ function displayResults() {
       "8.8": {
          "gcc": "8",
          "initial_version": "4.18.0-477.10.1.el8_8",
+         "max_python_version": "N/A",
+         "max_ansible_version": "N/A",
          "end_of_support": "May 31, 2027",
          "support": "ends",
          "e4s": "available",
+         "sap_note_number_hana": "2777782",
          "min_version_for_hana": {
             "x86_64": "4.18.0-477.13.1.el8_8",
             "ppc64le": "4.18.0-477.13.1.el8_8"
@@ -473,9 +819,12 @@ function displayResults() {
       "8.9": {
          "gcc": "8",
          "initial_version": "4.18.0-513.5.1.el8_9",
+         "max_python_version": "N/A",
+         "max_ansible_version": "N/A",
          "end_of_support": "April 30, 2024",
          "support": "ended",
          "e4s": "not available",
+         "sap_note_number_hana": "2777782",
          "min_version_for_hana": {
             "x86_64": "N/A",
             "ppc64le": "N/A"
@@ -484,9 +833,12 @@ function displayResults() {
       "8.10": {
          "gcc": "8",
          "initial_version": "4.18.0-553.el8_10",
+         "max_python_version": "N/A",
+         "max_ansible_version": "N/A",
          "end_of_support": "May 31, 2029",
          "support": "ends",
          "e4s": "not available",
+         "sap_note_number_hana": "2777782",
          "min_version_for_hana": {
             "x86_64": "4.18.0-553.16.1.el8_10",
             "ppc64le": "4.18.0-553.16.1.el8_10"
@@ -495,9 +847,12 @@ function displayResults() {
       "9.0": {
          "gcc": "11",
          "initial_version": "5.14.0-70.13.1.el9_0",
+         "max_python_version": "N/A",
+         "max_ansible_version": "N/A",
          "end_of_support": "May 31, 2026",
          "support": "ended",
          "e4s": "available",
+         "sap_note_number_hana": "3108302",
          "min_version_for_hana": {
             "x86_64": "5.14.0-70.22.1.el9_0",
             "ppc64le": "5.14.0-70.43.1.el9_0"
@@ -506,9 +861,12 @@ function displayResults() {
       "9.1": {
          "gcc": "11",
          "initial_version": "5.14.0-162.6.1.el9_1",
+         "max_python_version": "N/A",
+         "max_ansible_version": "N/A",
          "end_of_support": "April 30, 2023",
          "support": "ended",
          "e4s": "not available",
+         "sap_note_number_hana": "3108302",
          "min_version_for_hana": {
             "x86_64": "N/A",
             "ppc64le": "N/A"
@@ -517,9 +875,12 @@ function displayResults() {
       "9.2": {
          "gcc": "11",
          "initial_version": "5.14.0-284.11.1.el9_2",
+         "max_python_version": "3.9.16-1.el9_2.16",
+         "max_ansible_version": "2.14.2-5.el9_2",
          "end_of_support": "May 31, 2027",
          "support": "ends",
          "e4s": "available",
+         "sap_note_number_hana": "3108302",
          "min_version_for_hana": {
             "x86_64": "5.14.0-284.25.1.el9_2",
             "ppc64le": "5.14.0-284.25.1.el9_2"
@@ -528,9 +889,12 @@ function displayResults() {
       "9.3": {
          "gcc": "11",
          "initial_version": "5.14.0-362.8.1.el9_3",
+         "max_python_version": "N/A",
+         "max_ansible_version": "N/A",
          "end_of_support": "April 30, 2024",
          "support": "ended",
          "e4s": "not available",
+         "sap_note_number_hana": "3108302",
          "min_version_for_hana": {
             "x86_64": "N/A",
             "ppc64le": "N/A"
@@ -539,9 +903,12 @@ function displayResults() {
       "9.4": {
          "gcc": "11",
          "initial_version": "5.14.0-427.13.1.el9_4",
+         "max_python_version": "3.9.18-3.el9_4.15",
+         "max_ansible_version": "2.14.14-1.el9_4.1",
          "end_of_support": "April 30, 2028",
          "support": "ends",
          "e4s": "available",
+         "sap_note_number_hana": "3108302",
          "min_version_for_hana": {
             "x86_64": "5.14.0-427.16.1.el9_4",
             "ppc64le": "5.14.0-427.16.1.el9_4"
@@ -550,9 +917,12 @@ function displayResults() {
       "9.5": {
          "gcc": "11",
          "initial_version": "5.14.0-503.11.1.el9_5",
+         "max_python_version": "N/A",
+         "max_ansible_version": "N/A",
          "end_of_support": "April 30, 2025",
          "support": "ended",
          "e4s": "not available",
+         "sap_note_number_hana": "3108302",
          "min_version_for_hana": {
             "x86_64": "N/A",
             "ppc64le": "N/A"
@@ -561,9 +931,12 @@ function displayResults() {
       "9.6": {
          "gcc": "11",
          "initial_version": "5.14.0-570.12.1.el9_6",
+         "max_python_version": "3.9.21-2.el9_6.8",
+         "max_ansible_version": "2.14.18-1.el9_6.1",
          "end_of_support": "May 31, 2029",
          "support": "ends",
          "e4s": "available",
+         "sap_note_number_hana": "3108302",
          "min_version_for_hana": {
             "x86_64": "5.14.0-570.17.1.el9_6",
             "ppc64le": "5.14.0-570.17.1.el9_6"
@@ -572,9 +945,12 @@ function displayResults() {
       "9.7": {
          "gcc": "11",
          "initial_version": "5.14.0-611.5.1.el9_7",
+         "max_python_version": "N/A",
+         "max_ansible_version": "N/A",
          "end_of_support": "April 30, 2026",
          "support": "ended",
          "e4s": "not available",
+         "sap_note_number_hana": "3108302",
          "min_version_for_hana": {
             "x86_64": "N/A",
             "ppc64le": "N/A"
@@ -583,9 +959,12 @@ function displayResults() {
       "9.8": {
          "gcc": "11",
          "initial_version": "5.14.0-687.5.1.el9_8",
+         "max_python_version": "3.9.25-7.el9_8.6",
+         "max_ansible_version": "2.14.18-3.el9_8.1",
          "end_of_support": "May 31, 2030",
          "support": "ends",
          "e4s": "available",
+         "sap_note_number_hana": "3108302",
          "min_version_for_hana": {
             "x86_64": "5.14.0-687.64.1.el9_8",
             "ppc64le": "5.14.0-687.64.1.el9_8"
@@ -594,9 +973,12 @@ function displayResults() {
       "9.9": {
          "gcc": "11",
          "initial_version": "5.14.0-741.14.1.el9_9",
+         "max_python_version": "N/A",
+         "max_ansible_version": "N/A",
          "end_of_support": "April 30, 2027",
          "support": "ended",
          "e4s": "not available",
+         "sap_note_number_hana": "3108302",
          "min_version_for_hana": {
             "x86_64": "N/A",
             "ppc64le": "N/A"
@@ -605,9 +987,12 @@ function displayResults() {
       "10.0": {
          "gcc": "14",
          "initial_version": "6.12.0-55.9.1.el10_0",
+         "max_python_version": "3.12.9-2.el10_0.13",
+         "max_ansible_version": "2.16.14-1.el10_0.1",
          "end_of_support": "May 31, 2029",
          "support": "ends",
          "e4s": "available",
+         "sap_note_number_hana": "3562919",
          "min_version_for_hana": {
             "x86_64": "6.12.0-55.30.1.el10_0",
             "ppc64le": "6.12.0-55.30.1.el10_0"
@@ -616,9 +1001,12 @@ function displayResults() {
       "10.1": {
          "gcc": "14",
          "initial_version": "6.12.0-124.8.1.el10_1",
+         "max_python_version": "N/A",
+         "max_ansible_version": "N/A",
          "end_of_support": "April 30, 2026",
          "support": "ended",
          "e4s": "not available",
+         "sap_note_number_hana": "3562919",
          "min_version_for_hana": {
             "x86_64": "N/A",
             "ppc64le": "N/A"
@@ -627,9 +1015,12 @@ function displayResults() {
       "10.2": {
          "gcc": "14",
          "initial_version": "6.12.0-211.7.1.el10_2",
+         "max_python_version": "3.12.15-1.el10_2.2",
+         "max_ansible_version": "2.16.16-2.el10_2.1",
          "end_of_support": "May 31, 2030",
          "support": "ends",
          "e4s": "available",
+         "sap_note_number_hana": "3562919",
          "min_version_for_hana": {
             "x86_64": "6.12.0-211.63.1.el10_2",
             "ppc64le": "6.12.0-211.63.1.el10_2"
@@ -638,9 +1029,12 @@ function displayResults() {
       "10.3": {
          "gcc": "14",
          "initial_version": "6.12.0-264.9.1.el10_3",
+         "max_python_version": "N/A",
+         "max_ansible_version": "N/A",
          "end_of_support": "April 30, 2027",
          "support": "ends",
          "e4s": "not available",
+         "sap_note_number_hana": "3562919",
          "min_version_for_hana": {
             "x86_64": "N/A",
             "ppc64le": "N/A"
@@ -683,6 +1077,7 @@ function displayResults() {
      if(elem[i].checked) vRHEL=elem[i].value;
    }
    var vRHELmajor = vRHEL.split(".")[0];
+   var vRHELminor = vRHEL.split(".")[1];
 //  alert ("vRHELmajor = " + vRHELmajor);
    elem = document.getElementsByName('haSelect');
    for(i = 0; i < elem.length; i++) {
@@ -1475,6 +1870,7 @@ function displayResults() {
          }
          else if (vRHEL == "7.8") {
 // HANA 2.0 RHEL 7.8
+            vRepoType = "";
             document.getElementById("id_Repo_type_e4s").disabled = true;
             document.getElementById("id_Repo_type_eus").disabled = true;
             document.getElementById("id_Repo_type_normal").checked = true;
@@ -1500,21 +1896,29 @@ function displayResults() {
                   vRHEL == "8.8" ||
                   vRHEL == "8.10") {
 // HANA 2.0 RHEL 8.0, 8.1, 8.2, 8.4, 8.6, 8.8, 8.10
+            if (vRHEL == "8.10") {
+               vRepoType = "";
+            }
             document.getElementById("id_Repo_type_e4s").disabled = false;
             document.getElementById("id_Repo_type_eus").disabled = false;
             document.getElementById("idResources").innerHTML = resources_hana_x_rhel8;
             document.getElementById("id_ppc64").disabled = true;
             document.getElementById("idSubscription").innerHTML = "<a href=\"https://access.redhat.com/solutions/3082481\">" + rhel_for_sap_solutions_subscription[vArch] + "</a>";
-            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC " +
-              rhel_kernel[vRHEL].gcc +
-              "</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL8\">Kernel Version: " +
-              rhel_kernel[vRHEL].initial_version + "</a>. " +
-              "<a href=\"https://me.sap.com/notes/2777782\">Minimum required: " +
-              rhel_kernel[vRHEL].min_version_for_hana[vArch] + "</a>. " +
-              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S " +
-              rhel_kernel[vRHEL].e4s + "; support " +
-              rhel_kernel[vRHEL].support + " " +
-              rhel_kernel[vRHEL].end_of_support + "</a>";
+            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>" +
+              "GCC " + rhel_sap[vRHELmajor].gcc + "</b></a>. " +
+              "<a href=\"https://access.redhat.com/articles/3078#RHEL" + vRHELmajor + "\">Kernel Version: " +
+              rhel_sap[vRHELmajor][vRHELminor].initial_version + "</a>. " +
+              "<a href=\"https://me.sap.com/notes/" + rhel_sap[vRHELmajor].sap_note_number_hana + "\">Minimum required: " +
+              rhel_sap[vRHELmajor][vRHELminor].min_version_for_hana[vArch] + "</a>. " +
+              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" +
+              "E4S: " + rhel_sap[vRHELmajor][vRHELminor].e4s + "; " +
+              "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.<br>" +
+              "Max. Python version: <span class=\"copyable\" title=\"Click to copy\" onclick=\"copyText(this)\">" +
+              rhel_sap[vRHELmajor][vRHELminor].max_python_version + "</span>" +
+              "<span class=\"copied-msg\">copied to clipboard</span>" +
+              " . Max. Ansible version: <span class=\"copyable\" title=\"Click to copy\" onclick=\"copyText(this)\">" +
+              rhel_sap[vRHELmajor][vRHELminor].max_ansible_version + "</span>" +
+              "<span class=\"copied-msg\">copied to clipboard</span>";
             if (vDisable == "yes") {
                _disableRepoText = disable_all_repos_before_enabling;
             }
@@ -1548,50 +1952,51 @@ function displayResults() {
               "--enable=\"" + "rhel-" + vRHELmajor + "-for-" + vArch + _sap_solutions + vRepoType + "-rpms" + "\" \\<br>" +
               "--enable=\"" + "rhel-" + vRHELmajor + "-for-" + vArch + _sap_netweaver + vRepoType + "-rpms" + "\"" +
               _haText;
-            if (vArch == "x86_64") {
 // HANA 2.0 x86_64 RHEL 8
+            if (vArch == "x86_64") {
                if (vDisable == "yes") {
                   _disableRepoText = disable_all_repos_before_enabling;
                }
                else {
                   _disableRepoText = "";
                }
-               if (vRHEL == "8.0") {
 // HANA 2.0 x86_64 RHEL 8.0
+               if (vRHEL == "8.0") {
                   document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 SPS04 only, starting with rev 40</a>" + ".&nbsp;" +
                     "<a href=\"https://me.sap.com/notes/2378962\">Latest rev: " + last_hana2_sps04 + "</a>." + "<br>" +
                     "HANA 2.0 <b>SPS04</b>: " + gcc7_compat_sap_not_req + ".<br>";
                }
-               else if (vRHEL == "8.1") {
 // HANA 2.0 x86_64 RHEL 8.1
+               else if (vRHEL == "8.1") {
                   document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 SPS04 rev 45 and newer, up to and including SPS06</a>" + ".&nbsp;" +
                     "<a href=\"https://me.sap.com/notes/2378962\">Latest rev: " + last_hana2_sps06 + "</a>." + "<br>" +
                     "HANA 2.0 <b>SPS04</b>: " + gcc7_compat_sap_not_req + ". <b>SPS05</b>: " + gcc9_compat_sap_req + ". <b>SPS06</b>: " + gcc10_compat_sap_req + ".<br>";
                }
-               else if (vRHEL == "8.2") {
 // HANA 2.0 x86_64 RHEL 8.2
+               else if (vRHEL == "8.2") {
                   document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 SPS04 rev 48.02 and newer and SPS05 rev 52 and newer, up to and including SPS06</a>" + ".&nbsp;" +
                     "<a href=\"https://me.sap.com/notes/2378962\">Latest rev: " + last_hana2_sps06 + "</a>." + "<br>" +
                     "HANA 2.0 <b>SPS04</b>: " + gcc7_compat_sap_not_req + ". <b>SPS05</b>: " + gcc9_compat_sap_req + ". <b>SPS06</b>: " + gcc10_compat_sap_req + ".<br>";
                }
-               else if (vRHEL == "8.4") {
 // HANA 2.0 x86_64 RHEL 8.4
+               else if (vRHEL == "8.4") {
                   document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 SPS05 rev 55 and newer</a>" + ".&nbsp;" +
                     "<a href=\"https://me.sap.com/notes/2378962\">Latest rev: " + last_hana2_sps07 + "</a>." + "<br>" +
                     "HANA 2.0 <b>SPS05</b>: " + gcc9_compat_sap_req + ". <b>SPS06</b>: " + gcc10_compat_sap_req + ". <b>SPS07</b>: " + gcc11_compat_sap_req + ".<br>";
                }
-               else if (vRHEL == "8.6") {
 // HANA 2.0 x86_64 RHEL 8.6
+               else if (vRHEL == "8.6") {
                   document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 SPS05 rev 59.02 and newer and SPS06 rev 63 and newer</a>" + ".&nbsp;" +
                     "<a href=\"https://me.sap.com/notes/2378962\">Latest rev: " + last_hana2_sps07 + "</a>." + "<br>" +
                     "HANA 2.0 <b>SPS05</b>: " + gcc9_compat_sap_req + ". <b>SPS06</b>: " + gcc10_compat_sap_req + ". <b>SPS07</b>: " + gcc11_compat_sap_req + ".<br>";
                }
-               else if (vRHEL == "8.8") {
 // HANA 2.0 x86_64 RHEL 8.8
+               else if (vRHEL == "8.8") {
                   document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 SPS05 rev 59.08 and newer and SPS06 rev 67.01 and newer</a>" + ".&nbsp;" +
                     "<a href=\"https://me.sap.com/notes/2378962\">Latest rev: " + last_hana2_sps07 + "</a>." + "<br>" +
                     "HANA 2.0 <b>SPS05</b>: " + gcc9_compat_sap_req + ". <b>SPS06</b>: " + gcc10_compat_sap_req + ". <b>SPS07</b>: " + gcc11_compat_sap_req + ".<br>";
                }
+// HANA 2.0 x86_64 RHEL 8.10
                else if (vRHEL == "8.10") {
                   document.getElementById("id_Repo_type_e4s").disabled = true;
                   document.getElementById("id_Repo_type_eus").disabled = true;
@@ -1614,50 +2019,51 @@ function displayResults() {
                   document.getElementById("idSubsriptionManagerReposEnable").innerHTML = "";
                }
             }
-            else if (vArch == "ppc64le") {
 // HANA 2.0 ppc64le
+            else if (vArch == "ppc64le") {
                document.getElementById("idResources").innerHTML = resources_hana_p_rhel8;
-               if (vRHEL == "8.0") {
 // HANA 2.0 ppc64le RHEL 8.0
+               if (vRHEL == "8.0") {
                   document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 SPS04 only, starting with rev 45</a>" + ".&nbsp;" +
                     "<a href=\"https://me.sap.com/notes/2378962\">Latest rev: " + last_hana2_sps04 + "</a>." + "<br>" +
                     "<a href=\"https://me.sap.com/notes/2055470\">Only on POWER9</a>. " +
                     "HANA 2.0 <b>SPS04</b>: " + gcc7_compat_sap_not_req + ".<br>";
                }
-               else if (vRHEL == "8.1") {
 // HANA 2.0 ppc64le RHEL 8.1
+               else if (vRHEL == "8.1") {
                   document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 SPS04 rev 45 and newer, up to and including SPS06</a>" + ".&nbsp;" +
                     "<a href=\"https://me.sap.com/notes/2378962\">Latest rev: " + last_hana2_sps06 + "</a>." + "<br>" +
                     "<a href=\"https://me.sap.com/notes/2055470\">Only on POWER9</a>. " +
                     "HANA 2.0 <b>SPS04</b>: " + gcc7_compat_sap_not_req + ". <b>SPS05</b>: " + gcc9_compat_sap_req + ". <b>SPS06</b>: " + gcc10_compat_sap_req + ".<br>";
                }
-               else if (vRHEL == "8.2") {
 // HANA 2.0 ppc64le RHEL 8.2
+               else if (vRHEL == "8.2") {
                   document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 SPS04 rev 48.02 and newer and SPS05 rev 52 and newer, up to and including SPS06</a>" + ".&nbsp;" +
                     "<a href=\"https://me.sap.com/notes/2378962\">Latest rev: " + last_hana2_sps06 + "</a>." + "<br>" +
                     "<a href=\"https://me.sap.com/notes/2055470\">Only on POWER9</a>. " +
                     "HANA 2.0 <b>SPS04</b>: " + gcc7_compat_sap_not_req + ". <b>SPS05</b>: " + gcc9_compat_sap_req + ". <b>SPS06</b>: " + gcc10_compat_sap_req + ".<br>";
                }
-               else if (vRHEL == "8.4") {
 // HANA 2.0 ppc64le RHEL 8.4
+               else if (vRHEL == "8.4") {
                   document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 SPS05 rev 55 and newer</a>" + ".&nbsp;" +
                     "<a href=\"https://me.sap.com/notes/2378962\">Latest rev: " + last_hana2_sps07 + "</a>." + "<br>" +
                     "<a href=\"https://me.sap.com/notes/2055470\">Only on POWER9 and Power10</a>. " +
                     "HANA 2.0 <b>SPS05</b>: " + gcc9_compat_sap_req + ". <b>SPS06</b>: " + gcc10_compat_sap_req + ". <b>SPS07</b>: " + gcc11_compat_sap_req + ".<br>";
                }
-               else if (vRHEL == "8.6") {
 // HANA 2.0 ppc64le RHEL 8.6
+               else if (vRHEL == "8.6") {
                   document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 SPS05 rev 59.02 and newer and SPS06 rev 63 and newer</a>" + ".&nbsp;" +
                     "<a href=\"https://me.sap.com/notes/2378962\">Latest rev: " + last_hana2_sps07 + "</a>." + "<br>" +
                     "<a href=\"https://me.sap.com/notes/2055470\">Only on POWER9 and Power10</a>. " +
                     "HANA 2.0 <b>SPS05</b>: " + gcc9_compat_sap_req + ". <b>SPS06</b>: " + gcc10_compat_sap_req + ". <b>SPS07</b>: " + gcc11_compat_sap_req + ".<br>";
                }
-               else if (vRHEL == "8.8") {
 // HANA 2.0 ppc64le RHEL 8.8
+               else if (vRHEL == "8.8") {
                   document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 SPS05 rev 59.08 and newer and SPS06 rev 67.01 and newer</a>" + ".&nbsp;" +
                     "<a href=\"https://me.sap.com/notes/2378962\">Latest rev: " + last_hana2_sps07 + "</a>." + "<br>" +
                     "HANA 2.0 <b>SPS05</b>: " + gcc9_compat_sap_req + ". <b>SPS06</b>: " + gcc10_compat_sap_req + ". <b>SPS07</b>: " + gcc11_compat_sap_req + ".<br>";
                }
+// HANA 2.0 ppc64le RHEL 8.10
                else if (vRHEL == "8.10") {
                   document.getElementById("id_Repo_type_e4s").disabled = true;
                   document.getElementById("id_Repo_type_eus").disabled = true;
@@ -1688,25 +2094,29 @@ function displayResults() {
             }
          }
          else if (vRHEL == "8.3" || vRHEL == "8.5" || vRHEL == "8.7" || vRHEL == "8.9") {
+// HANA 2.0 RHEL 8.3, 8.5, 8.7, 8.9
             document.getElementById("id_Repo_type_e4s").disabled = true;
             document.getElementById("id_Repo_type_eus").disabled = true;
             document.getElementById("id_Repo_type_normal").checked = true;
-// HANA 2.0 RHEL 8.3, 8.5, 8.7, 8.9
             document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not supported for RHEL " + vRHEL + "</a>" + "<br><br>";
             document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
             document.getElementById("idSubscription").innerHTML = "";
-            if (vRHEL == "8.3") {
-               document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL8\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. <a href=\"https://access.redhat.com/support/policy/updates/errata#Extended_Update_Support\">" + e4s_83 + "; support " + end_of_support_83 + "</a>";
-            }
-            else if (vRHEL == "8.5") {
-               document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL8\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. <a href=\"https://access.redhat.com/support/policy/updates/errata#Extended_Update_Support\">" + e4s_85 + "; support " + end_of_support_85 + "</a>";
-            }
-            else if (vRHEL == "8.7") {
-               document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL8\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. <a href=\"https://access.redhat.com/support/policy/updates/errata#Extended_Update_Support\">" + e4s_87 + "; support " + end_of_support_87 + "</a>";
-            }
-            else if (vRHEL == "8.9") {
-               document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 8</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL8\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. <a href=\"https://access.redhat.com/support/policy/updates/errata#Extended_Update_Support\">" + e4s_89 + "; support " + end_of_support_89 + "</a>";
-            }
+            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>" +
+              "GCC " + rhel_sap[vRHELmajor].gcc + "</b></a>. " +
+              "<a href=\"https://access.redhat.com/articles/3078#RHEL" + vRHELmajor + "\">Kernel Version: " +
+              rhel_sap[vRHELmajor][vRHELminor].initial_version + "</a>. " +
+              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" +
+              "E4S: " + rhel_sap[vRHELmajor][vRHELminor].e4s + "; " +
+              "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.<br>" +
+              "Max. Python version: " + rhel_sap[vRHELmajor][vRHELminor].max_python_version +
+              " . Max. Ansible version: " + rhel_sap[vRHELmajor][vRHELminor].max_ansible_version;
+//            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>" +
+//              "GCC " + rhel_sap[vRHELmajor].gcc + "</b></a>. " +
+//              "<a href=\"https://access.redhat.com/articles/3078#RHEL" + vRHELmajor + "\">Kernel Version: " +
+//              rhel_sap[vRHELmajor][vRHELminor].initial_version + "</a>. " +
+//              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" +
+//              "E4S: " + rhel_sap[vRHELmajor][vRHELminor].e4s + "; " +
+//              "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.";
             document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
             document.getElementById("titleCommands").innerHTML = "";
             document.getElementById("idRepos").innerHTML = "";
@@ -1760,16 +2170,21 @@ function displayResults() {
             }
 // HANA 2.0 RHEL 9.0 + 9.2 + 9.4 + 9.6 + 9.8
             document.getElementById("idSubscription").innerHTML = "<a href=\"https://access.redhat.com/solutions/3082481\">" + rhel_for_sap_solutions_subscription[vArch] + "</a>";
-            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC " +
-              rhel_kernel[vRHEL].gcc +
-              "</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL9\">Kernel Version: " +
-              rhel_kernel[vRHEL].initial_version + "</a>. " +
-              "<a href=\"https://me.sap.com/notes/3108302\">Minimum required: " +
-              rhel_kernel[vRHEL].min_version_for_hana[vArch] + "</a>. " +
-              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S " +
-              rhel_kernel[vRHEL].e4s + "; support " +
-              rhel_kernel[vRHEL].support + " " +
-              rhel_kernel[vRHEL].end_of_support + "</a>";
+            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>" +
+              "GCC " + rhel_sap[vRHELmajor].gcc + "</b></a>. " +
+              "<a href=\"https://access.redhat.com/articles/3078#RHEL" + vRHELmajor + "\">Kernel Version: " +
+              rhel_sap[vRHELmajor][vRHELminor].initial_version + "</a>. " +
+              "<a href=\"https://me.sap.com/notes/" + rhel_sap[vRHELmajor].sap_note_number_hana + "\">Minimum required: " +
+              rhel_sap[vRHELmajor][vRHELminor].min_version_for_hana[vArch] + "</a>. " +
+              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" +
+              "E4S: " + rhel_sap[vRHELmajor][vRHELminor].e4s + "; " +
+              "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.<br>" +
+              "Max. Python version: <span class=\"copyable\" title=\"Click to copy\" onclick=\"copyText(this)\">" +
+              rhel_sap[vRHELmajor][vRHELminor].max_python_version + "</span>" +
+              "<span class=\"copied-msg\">copied to clipboard</span>" +
+              " . Max. Ansible version: <span class=\"copyable\" title=\"Click to copy\" onclick=\"copyText(this)\">" +
+              rhel_sap[vRHELmajor][vRHELminor].max_ansible_version + "</span>" +
+              "<span class=\"copied-msg\">copied to clipboard</span>";
             if (vCloud == "no Cloud") {
                _rhui=""
                _rhui_ext = "";
@@ -1849,14 +2264,15 @@ function displayResults() {
             document.getElementById("id_Repo_type_eus").disabled = true;
             document.getElementById("id_Repo_type_normal").checked = true;
             document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not supported for RHEL " + vRHEL + "</a>" + "<br><br>";
-            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC " +
-              rhel_kernel[vRHEL].gcc +
-              "</b></a>. <a href=\"https://access.redhat.com/articles/red-hat-enterprise-linux-release-dates#RHEL9\">Kernel Version: " +
-              rhel_kernel[vRHEL].initial_version + "</a>. " +
-              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + "E4S " +
-              rhel_kernel[vRHEL].e4s +
-              "; end of support: " +
-              rhel_kernel[vRHEL].end_of_support + "</a>.";
+            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>" +
+              "GCC " + rhel_sap[vRHELmajor].gcc + "</b></a>. " +
+              "<a href=\"https://access.redhat.com/articles/3078#RHEL" + vRHELmajor + "\">Kernel Version: " +
+              rhel_sap[vRHELmajor][vRHELminor].initial_version + "</a>. " +
+              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" +
+              "E4S: " + rhel_sap[vRHELmajor][vRHELminor].e4s + "; " +
+              "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.<br>" +
+              "Max. Python version: " + rhel_sap[vRHELmajor][vRHELminor].max_python_version +
+              " . Max. Ansible version: " + rhel_sap[vRHELmajor][vRHELminor].max_ansible_version;
             document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
             document.getElementById("idSubscription").innerHTML = "";
             document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
@@ -1874,35 +2290,30 @@ function displayResults() {
                document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">SPS07 from rev 79.08, and SPS08 from rev 89</a>" + ".&nbsp;" +
                  "<a href=\"https://me.sap.com/notes/2378962\">Latest rev: " + last_hana2_sps08 + "</a>." + "<br>" +
                  "HANA 2.0 <b>SPS07</b>: " + gcc11_compat_sap_not_req + ". <b>SPS08</b>: " + gcc13_compat_sap_not_req + ".<br>";
-               document.getElementById("idSubscription").innerHTML = "<a href=\"https://access.redhat.com/solutions/3082481\">" + rhel_for_sap_solutions_subscription[vArch] + "</a>";
-               document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC " +
-                 rhel_kernel[vRHEL].gcc +
-                 "</b></a>. <a href=\"https://access.redhat.com/articles/red-hat-enterprise-linux-release-dates#RHEL10\">Kernel Version: " +
-                 rhel_kernel[vRHEL].initial_version + "</a>. " +
-                 "<a href=\"https://me.sap.com/notes/3562919\">Minimum required: " +
-                 rhel_kernel[vRHEL].min_version_for_hana[vArch] + "</a>. " +
-                 "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S " +
-                 rhel_kernel[vRHEL].e4s + "; support " +
-                 rhel_kernel[vRHEL].support + " " +
-                 rhel_kernel[vRHEL].end_of_support + "</a>";
             }
 // HANA 2.0 RHEL 10.2
             else if (vRHEL == "10.2") {
                document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">SPS07 from rev 79.11, and SPS08 from rev 89.05</a>" + ".&nbsp;" +
                  "<a href=\"https://me.sap.com/notes/2378962\">Latest rev: " + last_hana2_sps08 + "</a>." + "<br>" +
                  "HANA 2.0 <b>SPS07</b>: " + gcc11_compat_sap_not_req + ". <b>SPS08</b>: " + gcc13_compat_sap_not_req + ".<br>";
-               document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC " +
-                 rhel_kernel[vRHEL].gcc +
-                 "</b></a>. <a href=\"https://access.redhat.com/articles/red-hat-enterprise-linux-release-dates#RHEL10\">Kernel Version: " +
-                 rhel_kernel[vRHEL].initial_version + "</a>. " +
-                 "<a href=\"https://me.sap.com/notes/3562919\">Minimum required: " +
-                 rhel_kernel[vRHEL].min_version_for_hana[vArch] + "</a>. " +
-                 "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">E4S " +
-                 rhel_kernel[vRHEL].e4s + "; support " +
-                 rhel_kernel[vRHEL].support + " " +
-                 rhel_kernel[vRHEL].end_of_support + "</a>";
             }
 // HANA 2.0 RHEL 10.0 + 10.2
+            document.getElementById("idSubscription").innerHTML = "<a href=\"https://access.redhat.com/solutions/3082481\">" + rhel_for_sap_solutions_subscription[vArch] + "</a>";
+            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>" +
+              "GCC " + rhel_sap[vRHELmajor].gcc + "</b></a>. " +
+              "<a href=\"https://access.redhat.com/articles/3078#RHEL" + vRHELmajor + "\">Kernel Version: " +
+              rhel_sap[vRHELmajor][vRHELminor].initial_version + "</a>. " +
+              "<a href=\"https://me.sap.com/notes/" + rhel_sap[vRHELmajor].sap_note_number_hana + "\">Minimum required: " +
+              rhel_sap[vRHELmajor][vRHELminor].min_version_for_hana[vArch] + "</a>. " +
+              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" +
+              "E4S: " + rhel_sap[vRHELmajor][vRHELminor].e4s + "; " +
+              "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.<br>" +
+              "Max. Python version: <span class=\"copyable\" title=\"Click to copy\" onclick=\"copyText(this)\">" +
+              rhel_sap[vRHELmajor][vRHELminor].max_python_version + "</span>" +
+              "<span class=\"copied-msg\">copied to clipboard</span>" +
+              " . Max. Ansible version: <span class=\"copyable\" title=\"Click to copy\" onclick=\"copyText(this)\">" +
+              rhel_sap[vRHELmajor][vRHELminor].max_ansible_version + "</span>" +
+              "<span class=\"copied-msg\">copied to clipboard</span>";
             if (vCloud == "no Cloud") {
                _rhui=""
                _rhui_ext = "";
@@ -1963,14 +2374,15 @@ function displayResults() {
             document.getElementById("id_Repo_type_e4s").disabled = true;
             document.getElementById("id_Repo_type_eus").disabled = true;
             document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not supported for RHEL " + vRHEL + "</a>" + "<br><br>";
-            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC " +
-              rhel_kernel[vRHEL].gcc +
-              "</b></a>. <a href=\"https://access.redhat.com/articles/red-hat-enterprise-linux-release-dates#RHEL10\">Kernel Version: " +
-              rhel_kernel[vRHEL].initial_version + "</a>. " +
-              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + "E4S " +
-              rhel_kernel[vRHEL].e4s +
-              "; end of support: " +
-              rhel_kernel[vRHEL].end_of_support + "</a>.";
+            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>" +
+              "GCC " + rhel_sap[vRHELmajor].gcc + "</b></a>. " +
+              "<a href=\"https://access.redhat.com/articles/3078#RHEL" + vRHELmajor + "\">Kernel Version: " +
+              rhel_sap[vRHELmajor][vRHELminor].initial_version + "</a>. " +
+              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" +
+              "E4S: " + rhel_sap[vRHELmajor][vRHELminor].e4s + "; " +
+              "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.<br>" +
+              "Max. Python version: " + rhel_sap[vRHELmajor][vRHELminor].max_python_version +
+              " . Max. Ansible version: " + rhel_sap[vRHELmajor][vRHELminor].max_ansible_version;
             document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
             document.getElementById("idSubscription").innerHTML = "";
             document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
@@ -2633,7 +3045,6 @@ function displayResults() {
          else if (vRHEL == "10.2") {
             document.getElementById("id_Repo_type_e4s").disabled = false;
             document.getElementById("id_Repo_type_eus").disabled = false;
-            document.getElementById("id_Repo_type_normal").checked = true;
             document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 14</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL10\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
 "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_102 + "; support " + end_of_support_102 + "</a>";
          }
@@ -2645,5 +3056,27 @@ function displayResults() {
 "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_103 + "; support " + end_of_support_103 + "</a>";
          }
       }
+   }
+}
+
+// Copy the text of the clicked element to the clipboard and show a short message
+function copyText(el) {
+   var text = el.textContent.trim();
+   if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text);
+   }
+   else {
+      // Fallback, e.g. for file:// URLs
+      var range = document.createRange();
+      range.selectNodeContents(el);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      document.execCommand("copy");
+   }
+   var msg = el.nextElementSibling;
+   if (msg && msg.className == "copied-msg") {
+      msg.style.display = "inline";
+      setTimeout(function () { msg.style.display = "none"; }, 2000);
    }
 }
