@@ -236,6 +236,8 @@
 //       The Dec 16 2026
 // v1.32.0: Retructuring part 1, to prepare for adding max. Python and Ansible versions
 //       The Dec 18 2026
+// v2.0.0: Also display the highest Ansible and Python package version for many RHEL minor releases
+//       The Dec 18 2026
 
 function displaySelections() { // used for debugging
    var elem = document.getElementsByName('sapSelect');
@@ -378,8 +380,8 @@ function displayResults() {
          "sap_note_number_hana": "2777782",
          "0": {
             "initial_version": "4.18.0-80",
-            "max_python_version": "N/A",
-            "max_ansible_version": "N/A",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
             "end_of_support": "December 31, 2020",
             "support": "ended",
             "e4s": "available",
@@ -390,8 +392,8 @@ function displayResults() {
          },
          "1": {
             "initial_version": "4.18.0-147",
-            "max_python_version": "N/A",
-            "max_ansible_version": "N/A",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
             "end_of_support": "December 31, 2020",
             "support": "ended",
             "e4s": "available",
@@ -402,8 +404,8 @@ function displayResults() {
          },
          "2": {
             "initial_version": "4.18.0-193",
-            "max_python_version": "N/A",
-            "max_ansible_version": "N/A",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
             "end_of_support": "April 30, 2024",
             "support": "ended",
             "e4s": "available",
@@ -414,8 +416,8 @@ function displayResults() {
          },
          "3": {
             "initial_version": "4.18.0-240",
-            "max_python_version": "N/A",
-            "max_ansible_version": "N/A",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
             "end_of_support": "April 30, 2021",
             "support": "ended",
             "e4s": "not available",
@@ -426,8 +428,8 @@ function displayResults() {
          },
          "4": {
             "initial_version": "4.18.0-305",
-            "max_python_version": "N/A",
-            "max_ansible_version": "N/A",
+            "max_python_version": "3.9.2-2.module+el8.4.0+22379+dcc60181.4",
+            "max_ansible_version": "2.9.27-1.el8ae",
             "end_of_support": "May 31, 2025",
             "support": "ended",
             "e4s": "available",
@@ -438,8 +440,8 @@ function displayResults() {
          },
          "5": {
             "initial_version": "4.18.0-348",
-            "max_python_version": "N/A",
-            "max_ansible_version": "N/A",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
             "end_of_support": "April 30, 2022",
             "support": "ended",
             "e4s": "not available",
@@ -450,8 +452,8 @@ function displayResults() {
          },
          "6": {
             "initial_version": "4.18.0-372.9.1",
-            "max_python_version": "N/A",
-            "max_ansible_version": "N/A",
+            "max_python_version": "3.9.7-2.module+el8.6.0+23509+173bdf95.5",
+            "max_ansible_version": "2.12.2-4.el8_6",
             "end_of_support": "May 31, 2026",
             "support": "ended",
             "e4s": "available",
@@ -462,8 +464,8 @@ function displayResults() {
          },
          "7": {
             "initial_version": "4.18.0-425.3.1",
-            "max_python_version": "N/A",
-            "max_ansible_version": "N/A",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
             "end_of_support": "April 30, 2023",
             "support": "ended",
             "e4s": "not available",
@@ -474,8 +476,8 @@ function displayResults() {
          },
          "8": {
             "initial_version": "4.18.0-477.10.1.el8_8",
-            "max_python_version": "N/A",
-            "max_ansible_version": "N/A",
+            "max_python_version": "3.9.16-1.module+el8.8.0+23491+7a06a3e6.5",
+            "max_ansible_version": "2.14.2-4.el8_8",
             "end_of_support": "May 31, 2027",
             "support": "ends",
             "e4s": "available",
@@ -486,8 +488,8 @@ function displayResults() {
          },
          "9": {
             "initial_version": "4.18.0-513.5.1.el8_9",
-            "max_python_version": "N/A",
-            "max_ansible_version": "N/A",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
             "end_of_support": "April 30, 2024",
             "support": "ended",
             "e4s": "not available",
@@ -498,8 +500,8 @@ function displayResults() {
          },
          "10": {
             "initial_version": "4.18.0-553.el8_10",
-            "max_python_version": "N/A",
-            "max_ansible_version": "N/A",
+            "max_python_version": "3.12.16-2.el8_10",
+            "max_ansible_version": "2.16.3-5.el8_10",
             "end_of_support": "May 31, 2029",
             "support": "ends",
             "e4s": "not available",
@@ -514,8 +516,8 @@ function displayResults() {
          "sap_note_number_hana": "3108302",
          "0": {
             "initial_version": "5.14.0-70.13.1.el9_0",
-            "max_python_version": "N/A",
-            "max_ansible_version": "N/A",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
             "end_of_support": "May 31, 2026",
             "support": "ended",
             "e4s": "available",
@@ -526,8 +528,8 @@ function displayResults() {
          },
          "1": {
             "initial_version": "5.14.0-162.6.1.el9_1",
-            "max_python_version": "N/A",
-            "max_ansible_version": "N/A",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
             "end_of_support": "April 30, 2023",
             "support": "ended",
             "e4s": "not available",
@@ -550,8 +552,8 @@ function displayResults() {
          },
          "3": {
             "initial_version": "5.14.0-362.8.1.el9_3",
-            "max_python_version": "N/A",
-            "max_ansible_version": "N/A",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
             "end_of_support": "April 30, 2024",
             "support": "ended",
             "e4s": "not available",
@@ -574,8 +576,8 @@ function displayResults() {
          },
          "5": {
             "initial_version": "5.14.0-503.11.1.el9_5",
-            "max_python_version": "N/A",
-            "max_ansible_version": "N/A",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
             "end_of_support": "April 30, 2025",
             "support": "ended",
             "e4s": "not available",
@@ -598,8 +600,8 @@ function displayResults() {
          },
          "7": {
             "initial_version": "5.14.0-611.5.1.el9_7",
-            "max_python_version": "N/A",
-            "max_ansible_version": "N/A",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
             "end_of_support": "April 30, 2026",
             "support": "ended",
             "e4s": "not available",
@@ -622,8 +624,8 @@ function displayResults() {
          },
          "9": {
             "initial_version": "5.14.0-741.14.1.el9_9",
-            "max_python_version": "N/A",
-            "max_ansible_version": "N/A",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
             "end_of_support": "April 30, 2027",
             "support": "ended",
             "e4s": "not available",
@@ -650,8 +652,8 @@ function displayResults() {
          },
          "1": {
             "initial_version": "6.12.0-124.8.1.el10_1",
-            "max_python_version": "N/A",
-            "max_ansible_version": "N/A",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
             "end_of_support": "April 30, 2026",
             "support": "ended",
             "e4s": "not available",
@@ -674,8 +676,8 @@ function displayResults() {
          },
          "3": {
             "initial_version": "6.12.0-264.9.1.el10_3",
-            "max_python_version": "N/A",
-            "max_ansible_version": "N/A",
+            "max_python_version": "[not determined]",
+            "max_ansible_version": "[not determined]",
             "end_of_support": "April 30, 2027",
             "support": "ends",
             "e4s": "not available",
@@ -1868,6 +1870,7 @@ function displayResults() {
          }
          else if (vRHEL == "7.8") {
 // HANA 2.0 RHEL 7.8
+            vRepoType = "";
             document.getElementById("id_Repo_type_e4s").disabled = true;
             document.getElementById("id_Repo_type_eus").disabled = true;
             document.getElementById("id_Repo_type_normal").checked = true;
@@ -1893,6 +1896,9 @@ function displayResults() {
                   vRHEL == "8.8" ||
                   vRHEL == "8.10") {
 // HANA 2.0 RHEL 8.0, 8.1, 8.2, 8.4, 8.6, 8.8, 8.10
+            if (vRHEL == "8.10") {
+               vRepoType = "";
+            }
             document.getElementById("id_Repo_type_e4s").disabled = false;
             document.getElementById("id_Repo_type_eus").disabled = false;
             document.getElementById("idResources").innerHTML = resources_hana_x_rhel8;
@@ -1906,7 +1912,13 @@ function displayResults() {
               rhel_sap[vRHELmajor][vRHELminor].min_version_for_hana[vArch] + "</a>. " +
               "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" +
               "E4S: " + rhel_sap[vRHELmajor][vRHELminor].e4s + "; " +
-              "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.";
+              "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.<br>" +
+              "Max. Python version: <span class=\"copyable\" title=\"Click to copy\" onclick=\"copyText(this)\">" +
+              rhel_sap[vRHELmajor][vRHELminor].max_python_version + "</span>" +
+              "<span class=\"copied-msg\">copied to clipboard</span>" +
+              " . Max. Ansible version: <span class=\"copyable\" title=\"Click to copy\" onclick=\"copyText(this)\">" +
+              rhel_sap[vRHELmajor][vRHELminor].max_ansible_version + "</span>" +
+              "<span class=\"copied-msg\">copied to clipboard</span>";
             if (vDisable == "yes") {
                _disableRepoText = disable_all_repos_before_enabling;
             }
@@ -2095,7 +2107,16 @@ function displayResults() {
               rhel_sap[vRHELmajor][vRHELminor].initial_version + "</a>. " +
               "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" +
               "E4S: " + rhel_sap[vRHELmajor][vRHELminor].e4s + "; " +
-              "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.";
+              "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.<br>" +
+              "Max. Python version: " + rhel_sap[vRHELmajor][vRHELminor].max_python_version +
+              " . Max. Ansible version: " + rhel_sap[vRHELmajor][vRHELminor].max_ansible_version;
+//            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>" +
+//              "GCC " + rhel_sap[vRHELmajor].gcc + "</b></a>. " +
+//              "<a href=\"https://access.redhat.com/articles/3078#RHEL" + vRHELmajor + "\">Kernel Version: " +
+//              rhel_sap[vRHELmajor][vRHELminor].initial_version + "</a>. " +
+//              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" +
+//              "E4S: " + rhel_sap[vRHELmajor][vRHELminor].e4s + "; " +
+//              "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.";
             document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
             document.getElementById("titleCommands").innerHTML = "";
             document.getElementById("idRepos").innerHTML = "";
@@ -2157,7 +2178,13 @@ function displayResults() {
               rhel_sap[vRHELmajor][vRHELminor].min_version_for_hana[vArch] + "</a>. " +
               "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" +
               "E4S: " + rhel_sap[vRHELmajor][vRHELminor].e4s + "; " +
-              "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.";
+              "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.<br>" +
+              "Max. Python version: <span class=\"copyable\" title=\"Click to copy\" onclick=\"copyText(this)\">" +
+              rhel_sap[vRHELmajor][vRHELminor].max_python_version + "</span>" +
+              "<span class=\"copied-msg\">copied to clipboard</span>" +
+              " . Max. Ansible version: <span class=\"copyable\" title=\"Click to copy\" onclick=\"copyText(this)\">" +
+              rhel_sap[vRHELmajor][vRHELminor].max_ansible_version + "</span>" +
+              "<span class=\"copied-msg\">copied to clipboard</span>";
             if (vCloud == "no Cloud") {
                _rhui=""
                _rhui_ext = "";
@@ -2243,7 +2270,9 @@ function displayResults() {
               rhel_sap[vRHELmajor][vRHELminor].initial_version + "</a>. " +
               "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" +
               "E4S: " + rhel_sap[vRHELmajor][vRHELminor].e4s + "; " +
-              "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.";
+              "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.<br>" +
+              "Max. Python version: " + rhel_sap[vRHELmajor][vRHELminor].max_python_version +
+              " . Max. Ansible version: " + rhel_sap[vRHELmajor][vRHELminor].max_ansible_version;
             document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
             document.getElementById("idSubscription").innerHTML = "";
             document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
@@ -2278,7 +2307,13 @@ function displayResults() {
               rhel_sap[vRHELmajor][vRHELminor].min_version_for_hana[vArch] + "</a>. " +
               "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" +
               "E4S: " + rhel_sap[vRHELmajor][vRHELminor].e4s + "; " +
-              "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.";
+              "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.<br>" +
+              "Max. Python version: <span class=\"copyable\" title=\"Click to copy\" onclick=\"copyText(this)\">" +
+              rhel_sap[vRHELmajor][vRHELminor].max_python_version + "</span>" +
+              "<span class=\"copied-msg\">copied to clipboard</span>" +
+              " . Max. Ansible version: <span class=\"copyable\" title=\"Click to copy\" onclick=\"copyText(this)\">" +
+              rhel_sap[vRHELmajor][vRHELminor].max_ansible_version + "</span>" +
+              "<span class=\"copied-msg\">copied to clipboard</span>";
             if (vCloud == "no Cloud") {
                _rhui=""
                _rhui_ext = "";
@@ -2339,14 +2374,15 @@ function displayResults() {
             document.getElementById("id_Repo_type_e4s").disabled = true;
             document.getElementById("id_Repo_type_eus").disabled = true;
             document.getElementById("idRemarks").innerHTML = "<a href=\"https://me.sap.com/notes/2235581\">HANA 2.0 is not supported for RHEL " + vRHEL + "</a>" + "<br><br>";
-            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC " +
-              rhel_kernel[vRHEL].gcc +
-              "</b></a>. <a href=\"https://access.redhat.com/articles/red-hat-enterprise-linux-release-dates#RHEL10\">Kernel Version: " +
-              rhel_kernel[vRHEL].initial_version + "</a>. " +
-              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + "E4S " +
-              rhel_kernel[vRHEL].e4s +
-              "; end of support: " +
-              rhel_kernel[vRHEL].end_of_support + "</a>.";
+            document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>" +
+              "GCC " + rhel_sap[vRHELmajor].gcc + "</b></a>. " +
+              "<a href=\"https://access.redhat.com/articles/3078#RHEL" + vRHELmajor + "\">Kernel Version: " +
+              rhel_sap[vRHELmajor][vRHELminor].initial_version + "</a>. " +
+              "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" +
+              "E4S: " + rhel_sap[vRHELmajor][vRHELminor].e4s + "; " +
+              "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.<br>" +
+              "Max. Python version: " + rhel_sap[vRHELmajor][vRHELminor].max_python_version +
+              " . Max. Ansible version: " + rhel_sap[vRHELmajor][vRHELminor].max_ansible_version;
             document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
             document.getElementById("idSubscription").innerHTML = "";
             document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
@@ -3009,7 +3045,6 @@ function displayResults() {
          else if (vRHEL == "10.2") {
             document.getElementById("id_Repo_type_e4s").disabled = false;
             document.getElementById("id_Repo_type_eus").disabled = false;
-            document.getElementById("id_Repo_type_normal").checked = true;
             document.getElementById("idRHEL").innerHTML = "<a href=\"https://access.redhat.com/solutions/19458\"><b>GCC 14</b></a>. <a href=\"https://access.redhat.com/articles/3078#RHEL10\">Kernel Version: " + rhel_kernel[vRHEL].initial_version + "</a>. " +
 "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_102 + "; support " + end_of_support_102 + "</a>";
          }
@@ -3021,5 +3056,27 @@ function displayResults() {
 "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" + e4s_103 + "; support " + end_of_support_103 + "</a>";
          }
       }
+   }
+}
+
+// Copy the text of the clicked element to the clipboard and show a short message
+function copyText(el) {
+   var text = el.textContent.trim();
+   if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text);
+   }
+   else {
+      // Fallback, e.g. for file:// URLs
+      var range = document.createRange();
+      range.selectNodeContents(el);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      document.execCommand("copy");
+   }
+   var msg = el.nextElementSibling;
+   if (msg && msg.className == "copied-msg") {
+      msg.style.display = "inline";
+      setTimeout(function () { msg.style.display = "none"; }, 2000);
    }
 }
