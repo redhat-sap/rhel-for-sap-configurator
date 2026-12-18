@@ -234,7 +234,7 @@
 //       The Dec 10 2026
 // v1.31.0: SAP note 2378962: last HANA SPS08 rev is 089.07.
 //       The Dec 16 2026
-// v1.32.0: Retructuring part 1, to prepare for adding max. Python and Ansible versions
+// v1.32.0: Restructuring part 1, to prepare for adding max. Python and Ansible versions
 //       The Dec 18 2026
 // v2.0.0: Also display the highest Ansible and Python package version for many RHEL minor releases
 //       The Dec 18 2026
