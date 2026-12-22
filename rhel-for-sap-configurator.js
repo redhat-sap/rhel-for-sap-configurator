@@ -2273,8 +2273,12 @@ function displayResults() {
               "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" +
               "E4S: " + rhel_sap[vRHELmajor][vRHELminor].e4s + "; " +
               "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.<br>" +
-              "Max. Python version: " + rhel_sap[vRHELmajor][vRHELminor].max_python_version +
-              " . Max. Ansible version: " + rhel_sap[vRHELmajor][vRHELminor].max_ansible_version;
+              "Max. Python version: <span class=\"copyable\" title=\"Click to copy\" onclick=\"copyText(this)\">" +
+              rhel_sap[vRHELmajor][vRHELminor].max_python_version + "</span>" +
+              "<span class=\"copied-msg\">copied to clipboard</span>" +
+              " . Max. Ansible version: <span class=\"copyable\" title=\"Click to copy\" onclick=\"copyText(this)\">" +
+              rhel_sap[vRHELmajor][vRHELminor].max_ansible_version + "</span>" +
+              "<span class=\"copied-msg\">copied to clipboard</span>";
             document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
             document.getElementById("idSubscription").innerHTML = "";
             document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
@@ -2383,8 +2387,12 @@ function displayResults() {
               "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" +
               "E4S: " + rhel_sap[vRHELmajor][vRHELminor].e4s + "; " +
               "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.<br>" +
-              "Max. Python version: " + rhel_sap[vRHELmajor][vRHELminor].max_python_version +
-              " . Max. Ansible version: " + rhel_sap[vRHELmajor][vRHELminor].max_ansible_version;
+              "Max. Python version: <span class=\"copyable\" title=\"Click to copy\" onclick=\"copyText(this)\">" +
+              rhel_sap[vRHELmajor][vRHELminor].max_python_version + "</span>" +
+              "<span class=\"copied-msg\">copied to clipboard</span>" +
+              " . Max. Ansible version: <span class=\"copyable\" title=\"Click to copy\" onclick=\"copyText(this)\">" +
+              rhel_sap[vRHELmajor][vRHELminor].max_ansible_version + "</span>" +
+              "<span class=\"copied-msg\">copied to clipboard</span>";
             document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
             document.getElementById("idSubscription").innerHTML = "";
             document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
