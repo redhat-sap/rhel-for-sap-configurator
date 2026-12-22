@@ -238,6 +238,8 @@
 //       The Dec 18 2026
 // v2.0.0: Also display the highest Ansible and Python package version for many RHEL minor releases
 //       The Dec 18 2026
+// v2.0.1: Also display the highest Ansible and Python package version for RHEL 10.3 and 9.9
+//       The Dec 22 2026
 
 function displaySelections() { // used for debugging
    var elem = document.getElementsByName('sapSelect');
@@ -624,8 +626,8 @@ function displayResults() {
          },
          "9": {
             "initial_version": "5.14.0-741.14.1.el9_9",
-            "max_python_version": "[not determined]",
-            "max_ansible_version": "[not determined]",
+            "max_python_version": "3.9.25-17.el9_9.1",
+            "max_ansible_version": "2.14.18-5.el9",
             "end_of_support": "April 30, 2027",
             "support": "ended",
             "e4s": "not available",
@@ -676,8 +678,8 @@ function displayResults() {
          },
          "3": {
             "initial_version": "6.12.0-264.9.1.el10_3",
-            "max_python_version": "[not determined]",
-            "max_ansible_version": "[not determined]",
+            "max_python_version": "3.12.16-3.el10_3",
+            "max_ansible_version": "2.16.19-2.el10",
             "end_of_support": "April 30, 2027",
             "support": "ends",
             "e4s": "not available",
@@ -2271,8 +2273,12 @@ function displayResults() {
               "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" +
               "E4S: " + rhel_sap[vRHELmajor][vRHELminor].e4s + "; " +
               "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.<br>" +
-              "Max. Python version: " + rhel_sap[vRHELmajor][vRHELminor].max_python_version +
-              " . Max. Ansible version: " + rhel_sap[vRHELmajor][vRHELminor].max_ansible_version;
+              "Max. Python version: <span class=\"copyable\" title=\"Click to copy\" onclick=\"copyText(this)\">" +
+              rhel_sap[vRHELmajor][vRHELminor].max_python_version + "</span>" +
+              "<span class=\"copied-msg\">copied to clipboard</span>" +
+              " . Max. Ansible version: <span class=\"copyable\" title=\"Click to copy\" onclick=\"copyText(this)\">" +
+              rhel_sap[vRHELmajor][vRHELminor].max_ansible_version + "</span>" +
+              "<span class=\"copied-msg\">copied to clipboard</span>";
             document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
             document.getElementById("idSubscription").innerHTML = "";
             document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
@@ -2381,8 +2387,12 @@ function displayResults() {
               "<a href=\"https://access.redhat.com/support/policy/updates/errata_legacy#Update_Services_for_SAP_Solutions\">" +
               "E4S: " + rhel_sap[vRHELmajor][vRHELminor].e4s + "; " +
               "end of support: " + rhel_sap[vRHELmajor][vRHELminor].end_of_support + "</a>.<br>" +
-              "Max. Python version: " + rhel_sap[vRHELmajor][vRHELminor].max_python_version +
-              " . Max. Ansible version: " + rhel_sap[vRHELmajor][vRHELminor].max_ansible_version;
+              "Max. Python version: <span class=\"copyable\" title=\"Click to copy\" onclick=\"copyText(this)\">" +
+              rhel_sap[vRHELmajor][vRHELminor].max_python_version + "</span>" +
+              "<span class=\"copied-msg\">copied to clipboard</span>" +
+              " . Max. Ansible version: <span class=\"copyable\" title=\"Click to copy\" onclick=\"copyText(this)\">" +
+              rhel_sap[vRHELmajor][vRHELminor].max_ansible_version + "</span>" +
+              "<span class=\"copied-msg\">copied to clipboard</span>";
             document.getElementById("idResources").innerHTML = "<br><br><br><br><br>";
             document.getElementById("idSubscription").innerHTML = "";
             document.getElementById("titleRepos").innerHTML = vSAP + " is not supported for RHEL " + vRHEL + ".";
